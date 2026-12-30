@@ -1,0 +1,11 @@
+/* TEAM */
+Studio: RamaScript
+Founder & Developer: Ramanand Kumar
+Site: https://ramascript.com
+Contact: ramascript.main@gmail.com
+Play Store: https://play.google.com/store/apps/developer?id=RamaScript
+
+/* SITE */
+URL: https://ramascript.com/retro-games/
+Updated: 2026-12-30
+Standards: HTML5, CSS3, Vanilla JS, Web Audio API, PWA Service Worker, Schema.org JSON-LD

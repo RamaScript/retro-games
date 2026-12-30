@@ -104,4 +104,11 @@
 
     if (searchEl) searchEl.addEventListener('input', update);
   });
+
+  // Register offline Service Worker (caches shell + 10 local games)
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/retro-games/sw.js').catch(() => {});
+    });
+  }
 })();

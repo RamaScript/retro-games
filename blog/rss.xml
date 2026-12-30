@@ -5,7 +5,7 @@
     <link>https://ramascript.com/retro-games/blog/</link>
     <description>Practical winning strategies, math explainers, and offline gaming guides for Retro Games.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:43:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:48:40 +0000</lastBuildDate>
     <atom:link href="https://ramascript.com/retro-games/blog/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Best Offline Games for Android With No WiFi (2026 Guide)</title>
@@ -16,12 +16,28 @@
       <category>Offline Gaming</category>
     </item>
     <item>
+      <title>From Blockade to Nokia 3310: The Wild History of Snake</title>
+      <link>https://ramascript.com/retro-games/blog/history-of-snake-game-nokia-to-modern.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/history-of-snake-game-nokia-to-modern.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>How a 1976 coin-op called Blockade evolved into Nokia&#x27;s legendary 1997 Snake game — and why the loop still feels timeless decades later.</description>
+      <category>History</category>
+    </item>
+    <item>
       <title>How to Beat 2048: The Corner Strategy Explained Step by Step</title>
       <link>https://ramascript.com/retro-games/blog/how-to-win-2048-corner-strategy.html</link>
       <guid isPermaLink="true">https://ramascript.com/retro-games/blog/how-to-win-2048-corner-strategy.html</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description>Stop losing at 512! Learn the proven corner strategy, snake chain ordering, and common traps to consistently reach the 2048 and 4096 tiles.</description>
       <category>Strategy</category>
+    </item>
+    <item>
+      <title>Ludo vs Pachisi vs Parcheesi vs Sorry!: What&#x27;s the Difference?</title>
+      <link>https://ramascript.com/retro-games/blog/ludo-vs-parcheesi-vs-sorry-differences.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/ludo-vs-parcheesi-vs-sorry-differences.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>They all descend from the same ancient Indian cross-and-circle board game — here is how Ludo, Pachisi, Parcheesi, and Sorry! differ in dice, rules, and strategy.</description>
+      <category>History</category>
     </item>
     <item>
       <title>Snake Game Tips: How to Fill the Grid and Beat Your High Score</title>
@@ -32,12 +48,28 @@
       <category>Strategy</category>
     </item>
     <item>
+      <title>Best Airplane Mode Games for Android Long Flights (2026)</title>
+      <link>https://ramascript.com/retro-games/blog/best-airplane-mode-games-android.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/best-airplane-mode-games-android.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Survive a 4-to-12-hour flight without dead battery or paid plane WiFi. Here is the ultimate lightweight offline game playlist for Android.</description>
+      <category>Offline Gaming</category>
+    </item>
+    <item>
       <title>Ludo Rules &amp; Winning Strategy Guide (vs AI, 2-Player &amp; 4-Player)</title>
       <link>https://ramascript.com/retro-games/blog/ludo-rules-strategy-guide-win-more.html</link>
       <guid isPermaLink="true">https://ramascript.com/retro-games/blog/ludo-rules-strategy-guide-win-more.html</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <description>Complete Ludo rules (safe stars, 3-sixes rule, captures, home lane) plus smart risk-management tactics to win more 2-player, 4-player, and vs-AI matches.</description>
       <category>Strategy</category>
+    </item>
+    <item>
+      <title>5 Classic Pencil-and-Paper Games Reborn on Your Phone</title>
+      <link>https://ramascript.com/retro-games/blog/classic-pencil-and-paper-games-reborn.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/classic-pencil-and-paper-games-reborn.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>No pen, no graph paper? Rediscover Tic Tac Toe, Dots &amp;amp; Boxes, Sudoku, Mazes, and Tower of Hanoi right in your browser or pocket.</description>
+      <category>Offline Gaming</category>
     </item>
     <item>
       <title>How to Never Lose at Tic Tac Toe (And How Minimax AI Works)</title>
@@ -48,12 +80,28 @@
       <category>Strategy</category>
     </item>
     <item>
+      <title>2048 vs Threes!: Key Differences, Strategy &amp; Which Is Harder</title>
+      <link>https://ramascript.com/retro-games/blog/2048-vs-threes-differences-explained.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/2048-vs-threes-differences-explained.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Compare 2048 and Threes! side by side: sliding mechanics, 1+2 vs 2+2 merges, difficulty curve, and why 2048 became a global browser hit.</description>
+      <category>Strategy</category>
+    </item>
+    <item>
       <title>Tower of Hanoi Formula Explained: Solving 3 to 7 Disks in Minimum Moves</title>
       <link>https://ramascript.com/retro-games/blog/tower-of-hanoi-formula-explained.html</link>
       <guid isPermaLink="true">https://ramascript.com/retro-games/blog/tower-of-hanoi-formula-explained.html</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <description>Understand the exact Tower of Hanoi formula, why minimum moves double each disk, the odd/even starting peg rule, and how recursion solves 3 to 7 disks effortlessly.</description>
       <category>Brain &amp; Kids</category>
+    </item>
+    <item>
+      <title>How Game AI Works Inside Retro Games (Minimax, Heuristics &amp; BFS)</title>
+      <link>https://ramascript.com/retro-games/blog/how-unbeatable-ai-works-retro-games.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/how-unbeatable-ai-works-retro-games.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A clean developer walkthrough of the classic algorithms powering Retro Games: unbeatable Minimax, Dots &amp;amp; Boxes chain-avoidance, Ludo scoring, and BFS maze hints.</description>
+      <category>Dev Notes</category>
     </item>
     <item>
       <title>Dots &amp; Boxes Strategy: Double-Dealing, Parity &amp; Winning Chains</title>
