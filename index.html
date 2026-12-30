@@ -1,77 +1,813 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Retro Games - Arcade Reimagined</title>
-    <link rel="stylesheet" href="style.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <header>
-      <div class="container nav">
-        <div class="logo">
-          <img src="logo.png" alt="Retro Games Logo" />
-          <span>Retro Games</span>
-        </div>
-        <nav>
-          <a href="#features">Features</a>
-          <a href="#about">About</a>
-          <a href="privacy.html">Privacy</a>
-          <a href="terms.html">Terms</a>
-        </nav>
-      </div>
-    </header>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retro Games — Play 11 Classic Offline Arcade &amp; Puzzle Games Free</title>
+  <meta name="description" content="Play 11 classic games free in your browser or offline on Android: Snake, Flappy Bird, 2048, Ludo (2P/4P &amp; AI), Tic Tac Toe, Simon Says, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze &amp; Cap Sort.">
+  <meta name="keywords" content="retro games, offline games android, play snake online, play 2048 online, free ludo online, classic arcade games no wifi, tic tac toe unbeatable ai, dots and boxes online, tower of hanoi, sudoku free, maze game 200 levels, cap sort puzzle">
+  <meta name="author" content="RamaScript">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#080912">
+  <meta name="application-name" content="Retro Games">
+  <link rel="canonical" href="https://ramascript.com/retro-games/">
+  <link rel="alternate" type="text/plain" title="LLM Summary" href="https://ramascript.com/retro-games/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLM Full Knowledge Base" href="https://ramascript.com/retro-games/llms-full.txt">
+  <link rel="alternate" type="application/json" title="Retro Games Entity JSON" href="https://ramascript.com/retro-games/app-info.json">
+  <link rel="alternate" type="application/rss+xml" title="Retro Games Blog RSS" href="https://ramascript.com/retro-games/blog/rss.xml">
 
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Retro Games">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://ramascript.com/retro-games/">
+  <meta property="og:title" content="Retro Games — Play 11 Classic Offline Arcade &amp; Puzzle Games Free">
+  <meta property="og:description" content="Play 11 classic games free in your browser or offline on Android: Snake, Flappy Bird, 2048, Ludo (2P/4P &amp; AI), Tic Tac Toe, Simon Says, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze &amp; Cap Sort.">
+  <meta property="og:image" content="https://ramascript.com/retro-games/assets/og-banner.jpg">
+  <meta property="og:image:alt" content="Retro Games — 11 Classic Offline Arcade &amp; Puzzle Games">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Retro Games — Play 11 Classic Offline Arcade &amp; Puzzle Games Free">
+  <meta name="twitter:description" content="Play 11 classic games free in your browser or offline on Android: Snake, Flappy Bird, 2048, Ludo (2P/4P &amp; AI), Tic Tac Toe, Simon Says, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze &amp; Cap Sort.">
+  <meta name="twitter:image" content="https://ramascript.com/retro-games/assets/og-banner.jpg">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ramascript.com/retro-games/#website",
+      "name": "Retro Games",
+      "alternateName": "Retro Games: 11 Offline Games",
+      "url": "https://ramascript.com/retro-games/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://ramascript.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ramascript.com/#organization",
+      "name": "RamaScript",
+      "url": "https://ramascript.com",
+      "email": "ramascript.main@gmail.com",
+      "logo": "https://ramascript.com/retro-games/assets/icon-512.png",
+      "founder": {
+        "@id": "https://ramascript.com/#founder"
+      },
+      "sameAs": [
+        "https://github.com/RamaScript",
+        "https://x.com/RamaScript",
+        "https://play.google.com/store/apps/developer?id=RamaScript"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ramascript.com/#founder",
+      "name": "Ramanand Kumar",
+      "alternateName": "RamaScript",
+      "url": "https://ramascript.com"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ramascript.com/retro-games/#webpage",
+      "url": "https://ramascript.com/retro-games/",
+      "name": "Retro Games — Play 11 Classic Offline Arcade & Puzzle Games Free",
+      "isPartOf": {
+        "@id": "https://ramascript.com/retro-games/#website"
+      },
+      "about": {
+        "@id": "https://ramascript.com/retro-games/#app"
+      },
+      "datePublished": "2026-03-01",
+      "dateModified": "2026-12-30",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".hero-sub",
+          ".answer-box"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ramascript.com/retro-games/#app",
+      "name": "Retro Games: 11 Offline Games",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Android, Web Browser",
+      "softwareVersion": "1.0.17",
+      "url": "https://ramascript.com/retro-games/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.ramascript.retro_games",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.ramascript.retro_games",
+      "image": "https://ramascript.com/retro-games/assets/og-banner.jpg",
+      "description": "11 classic retro arcade, board, and brain puzzle games in one lightweight app and instant browser arcade: Snake, Flappy Bird, 2048, Ludo, Tic Tac Toe, Simon Says, Dots & Boxes, Tower of Hanoi, Sudoku, Maze (200 levels), and Cap Sort.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@id": "https://ramascript.com/#organization"
+      },
+      "featureList": [
+        "11 classic arcade, board, and puzzle games",
+        "Playable instantly online in the Web Arcade module",
+        "Offline-first Android app with local SQLite stats",
+        "Local 2-player and 4-player pass-and-play modes",
+        "Unbeatable Minimax AI in Tic Tac Toe and smart AI in Ludo & Dots & Boxes",
+        "Kid-friendly age groups and TTS read-aloud rules",
+        "Dark & Light arcade themes"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "11 Classic Games in Retro Games",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Snake",
+          "url": "https://ramascript.com/retro-games/play/snake/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Flappy Bird",
+          "url": "https://ramascript.com/retro-games/play/flappy-bird/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "2048",
+          "url": "https://ramascript.com/retro-games/play/2048/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Ludo",
+          "url": "https://ramascript.com/retro-games/play/ludo/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Tic Tac Toe",
+          "url": "https://ramascript.com/retro-games/play/tic-tac-toe/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Dots & Boxes",
+          "url": "https://ramascript.com/retro-games/play/dots-and-boxes/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Simon Says",
+          "url": "https://ramascript.com/retro-games/play/simon-says/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Tower of Hanoi",
+          "url": "https://ramascript.com/retro-games/play/tower-of-hanoi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Sudoku",
+          "url": "https://ramascript.com/retro-games/play/sudoku/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Maze",
+          "url": "https://ramascript.com/retro-games/play/maze/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Cap Sort",
+          "url": "https://ramascript.com/retro-games/play/cap-sort/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Retro Games completely free to play on the web and Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All 11 classic games are free to play right inside your browser in our <a href='https://ramascript.com/retro-games/play/'>Web Arcade</a> with no signup, no downloads, and zero pop-up ads. The Android app is also available free on Google Play."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which games are included in Retro Games?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retro Games bundles 11 timeless arcade, board, and brain puzzle classics: Flappy Bird, Snake, 2048, Simon Says, Tic Tac Toe, Ludo, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze (200 levels), and Cap Sort."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Retro Games work offline with no WiFi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On the web arcade, all 11 games run locally in your browser with saved high scores in localStorage. On Android, 10 games run completely offline natively using local SQLite storage and audio assets; Cap Sort currently uses an in-app web view."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can two or four people play together on one phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! Ludo supports 2-player and 4-player local pass-and-play (plus vs AI), while Tic Tac Toe and Dots &amp; Boxes both include local 2-player modes alongside smart AI opponents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Retro Games safe and kid-friendly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Android app includes zero account walls, age-group tips (Under 5, 6–8, 9–12), optional text-to-speech read-aloud rules, and gentle sound effects. Both web and mobile apps store progress strictly on your own device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to create an account to save high scores?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No account or email is ever needed. On the web, your best scores, wins, losses, and maze/cap-sort level progress save automatically in your browser's localStorage. On Android, profiles and match history live in a local SQLite database."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I play the games with a keyboard or touchscreen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every playable game automatically adapts: desktop players get Arrow/WASD keys, Spacebar, number keys (1–4 for Simon Says, 1–9 for Sudoku), and mouse controls, while mobile players get touch swipes, tap controls, and an on-screen D-pad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes Retro Games different from typical mobile arcade apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Instead of bloated 3D assets, forced online logins, or downloading 11 separate apps, Retro Games gives you a lightweight, unified neon arcade with crisp Light &amp; Dark themes, real AI opponents, stats tracking, and instant web play."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.webp" alt="Retro Games logo" width="38" height="38">
+        <span>Retro <span class="brand-accent">Games</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="play/">Web Arcade</a>
+        <a href="index.html#games">11 Games</a>
+        <a href="index.html#features">Features</a>
+        <a href="blog/">Blog</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="icon-moon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="btn btn-play btn-sm hide-sm" href="play/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg> Play Free</a>
+        <a class="btn btn-secondary btn-sm hide-sm" href="https://play.google.com/store/apps/details?id=com.ramascript.retro_games" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .55.45 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zm-4.97-5.84 1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.48a7.47 7.47 0 0 0-5.3 0L7.87.16a.5.5 0 0 0-.7.7l1.3 1.3A6.48 6.48 0 0 0 6 7h12a6.48 6.48 0 0 0-2.47-4.84zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg> App</a>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="play/">Play Web Arcade (11 Games)</a>
+      <a href="index.html#games">All Games</a>
+      <a href="index.html#features">Features</a>
+      <a href="blog/">Strategy Blog &amp; Guides</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="https://play.google.com/store/apps/details?id=com.ramascript.retro_games" target="_blank" rel="noopener">Download on Google Play</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
     <section class="hero">
-      <div class="container hero-content">
-        <h1>Classic Games. Modern Experience.</h1>
-        <p>
-          Play Snake, Flappy, Simon Says, Tic Tac Toe and more — all inside one
-          beautifully designed arcade app.
-        </p>
-        <a href="#" class="btn">Download on Google Play</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="dot"></span> 11 Classic Games · Web + Android</span>
+          <h1>Classic Arcade.<br><span class="grad">Zero WiFi Needed.</span></h1>
+          <p class="hero-sub">Play Snake, Flappy Bird, 2048, Ludo, Sudoku, Tic Tac Toe, Maze &amp; more — <strong>instantly free in our Web Arcade</strong> or inside one lightweight Android app built for offline play.</p>
+          <div class="hero-actions">
+            <a class="btn btn-play" href="play/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg> Launch Web Arcade</a>
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ramascript.retro_games" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .55.45 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zm-4.97-5.84 1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.48a7.47 7.47 0 0 0-5.3 0L7.87.16a.5.5 0 0 0-.7.7l1.3 1.3A6.48 6.48 0 0 0 6 7h12a6.48 6.48 0 0 0-2.47-4.84zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg> Get on Google Play</a>
+          </div>
+          <div class="hero-chips">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Free &amp; No Account</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> 1P, 2P, 4P &amp; Smart AI</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Keyboard + Touch</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Kid-Friendly Voice Help</span>
+          </div>
+        </div>
+
+        <div class="cabinet-showcase" aria-label="Featured Web Arcade preview">
+          <div class="cabinet-top">
+            <span class="cabinet-dots"><i></i><i></i><i></i></span>
+            <span class="cabinet-badge">ARCADE HUB · INSERT 0 COINS</span>
+          </div>
+          <div class="cabinet-screen">
+            <img src="assets/feature-graphic.webp" alt="Retro Games arcade banner featuring Snake, Flappy Bird, 2048, Tic Tac Toe and Ludo" width="1024" height="500">
+            <div class="cabinet-screen-overlay">
+              <a class="btn btn-play btn-sm" style="align-self:flex-start" href="play/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg> Open All 11 Playable Games</a>
+            </div>
+          </div>
+          <div class="cabinet-quick-grid">
+            <a class="mini-cart" href="play/snake/" style="--accent:#ff4d6d">
+              <img src="assets/games/snake.webp" alt="Play Snake" width="96" height="96">
+              <span>Snake</span>
+            </a><a class="mini-cart" href="play/flappy-bird/" style="--accent:#ffd200">
+              <img src="assets/games/flappy-bird.webp" alt="Play Flappy Bird" width="96" height="96">
+              <span>Flappy Bird</span>
+            </a><a class="mini-cart" href="play/2048/" style="--accent:#ff6b35">
+              <img src="assets/games/2048.webp" alt="Play 2048" width="96" height="96">
+              <span>2048</span>
+            </a><a class="mini-cart" href="play/ludo/" style="--accent:#38bdf8">
+              <img src="assets/games/ludo.webp" alt="Play Ludo" width="96" height="96">
+              <span>Ludo</span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="features" class="features container">
-      <h2>Features</h2>
-      <div class="card-grid">
-        <div class="card">
-          <h3>Multiple Games</h3>
-          <p>Enjoy multiple retro classics in one seamless experience.</p>
-        </div>
-        <div class="card">
-          <h3>Achievements</h3>
-          <p>Unlock new levels and challenge your reflexes.</p>
-        </div>
-        <div class="card">
-          <h3>Smooth Performance</h3>
-          <p>Optimized for all Android devices.</p>
-        </div>
-        <div class="card">
-          <h3>Offline Play</h3>
-          <p>No internet? No problem. Play anytime.</p>
-        </div>
+    <!-- Stats Strip -->
+    <section class="stats-strip" aria-label="Key highlights">
+      <div class="container stats-grid">
+        <div class="stat-card" style="--accent:var(--cyan)"><span class="stat-val">11</span><span class="stat-label">Playable classics in 1 hub</span></div>
+        <div class="stat-card" style="--accent:var(--gold)"><span class="stat-val">200</span><span class="stat-label">Seeded Maze escape levels</span></div>
+        <div class="stat-card" style="--accent:var(--pink)"><span class="stat-val">1P–4P</span><span class="stat-label">Solo, vs AI &amp; pass-and-play</span></div>
+        <div class="stat-card" style="--accent:var(--green)"><span class="stat-val">0</span><span class="stat-label">Logins or accounts required</span></div>
       </div>
     </section>
 
-    <section id="about" class="about container">
-      <h2>About Retro Games</h2>
-      <p>
-        Retro Games brings together nostalgic arcade experiences in a clean,
-        modern interface. Designed for quick play sessions and long competitive
-        runs, the app focuses on performance, simplicity, and fun.
-      </p>
-    </section>
+    <hr class="neon-rule">
 
-    <footer>
+    <!-- 11 Games Showcase -->
+    <section id="games" class="section">
       <div class="container">
-        <p>© 2026 Retro Games. All rights reserved.</p>
+        <div class="section-head">
+          <span class="eyebrow">Pick a Cartridge</span>
+          <h2>All 11 Classics — Play Right Here</h2>
+          <p>Every game opens inside its own dedicated Web Arcade cabinet with keyboard shortcuts, mobile touch controls, synthesized SFX, and local high-score saving.</p>
+        </div>
+
+        <div class="answer-box">
+          <p><strong>What is Retro Games?</strong> Retro Games by RamaScript is a free collection of 11 classic arcade, board, and logic puzzle games (Flappy Bird, Snake, 2048, Simon Says, Tic Tac Toe, Ludo, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze, and Cap Sort) playable instantly in any modern browser and available as a lightweight Android app on Google Play.</p>
+        </div>
+
+        <div class="games-grid">
+                  <article class="game-card" style="--accent:#ff4d6d">
+          <a class="game-card-media" href="play/snake/" aria-label="Play Snake online">
+            <span class="game-card-badge">Arcade</span>
+            <img src="assets/games/snake.webp" alt="Snake arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/snake/">Snake</a></h3>
+              <span class="game-mode-tag">1P · 3 Speeds</span>
+            </div>
+            <p>Eat apples, dodge walls, chase golden +30 bonus berries across three speed modes.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>5+</b></span>
+            <a class="play-pill" href="play/snake/">Play Now →</a>
+          </div>
+        </article>        <article class="game-card" style="--accent:#ffd200">
+          <a class="game-card-media" href="play/flappy-bird/" aria-label="Play Flappy Bird online">
+            <span class="game-card-badge">Reflex</span>
+            <img src="assets/games/flappy-bird.webp" alt="Flappy Bird arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/flappy-bird/">Flappy Bird</a></h3>
+              <span class="game-mode-tag">1P · 3 Modes</span>
+            </div>
+            <p>Rhythmic pixel reflex runner with three pipe difficulties and Bronze to Platinum medals.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>6+</b></span>
+            <a class="play-pill" href="play/flappy-bird/">Play Now →</a>
+          </div>
+        </article>        <article class="game-card" style="--accent:#ff6b35">
+          <a class="game-card-media" href="play/2048/" aria-label="Play 2048 online">
+            <span class="game-card-badge">Puzzle</span>
+            <img src="assets/games/2048.webp" alt="2048 arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/2048/">2048</a></h3>
+              <span class="game-mode-tag">1P · Undo</span>
+            </div>
+            <p>Slide and double matching tiles toward 2048 (and 4096!) with a built-in Undo button.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>7+</b></span>
+            <a class="play-pill" href="play/2048/">Play Now →</a>
+          </div>
+        </article>        <article class="game-card" style="--accent:#38bdf8">
+          <a class="game-card-media" href="play/ludo/" aria-label="Play Ludo online">
+            <span class="game-card-badge">Board Game</span>
+            <img src="assets/games/ludo.webp" alt="Ludo arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/ludo/">Ludo</a></h3>
+              <span class="game-mode-tag">vs AI · 2P · 4P</span>
+            </div>
+            <p>Full 52-cell classic Ludo board with smart AI, 2-player, and 4-player local matches.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>6+</b></span>
+            <a class="play-pill" href="play/ludo/">Play Now →</a>
+          </div>
+        </article>        <article class="game-card" style="--accent:#4ecdc4">
+          <a class="game-card-media" href="play/tic-tac-toe/" aria-label="Play Tic Tac Toe online">
+            <span class="game-card-badge">Strategy</span>
+            <img src="assets/games/tic-tac-toe.webp" alt="Tic Tac Toe arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/tic-tac-toe/">Tic Tac Toe</a></h3>
+              <span class="game-mode-tag">vs AI · 2P</span>
+            </div>
+            <p>Battle an unbeatable Minimax AI, practice on Easy, or pass-and-play with a friend.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>4+</b></span>
+            <a class="play-pill" href="play/tic-tac-toe/">Play Now →</a>
+          </div>
+        </article>        <article class="game-card" style="--accent:#4ecdc4">
+          <a class="game-card-media" href="play/dots-and-boxes/" aria-label="Play Dots &amp; Boxes online">
+            <span class="game-card-badge">Strategy</span>
+            <img src="assets/games/dots-and-boxes.webp" alt="Dots &amp; Boxes arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/dots-and-boxes/">Dots &amp; Boxes</a></h3>
+              <span class="game-mode-tag">vs AI · 2P</span>
+            </div>
+            <p>Draw edges, complete boxes for bonus turns, and outsmart the chain-aware AI on 3×3 to 5×5 grids.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>6+</b></span>
+            <a class="play-pill" href="play/dots-and-boxes/">Play Now →</a>
+          </div>
+        </article>        <article class="game-card" style="--accent:#6bcb77">
+          <a class="game-card-media" href="play/simon-says/" aria-label="Play Simon Says online">
+            <span class="game-card-badge">Memory</span>
+            <img src="assets/games/simon-says.webp" alt="Simon Says arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/simon-says/">Simon Says</a></h3>
+              <span class="game-mode-tag">1P · 2 Tempos</span>
+            </div>
+            <p>Follow glowing color &amp; musical tone sequences as the pattern grows every round.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>4+</b></span>
+            <a class="play-pill" href="play/simon-says/">Play Now →</a>
+          </div>
+        </article>        <article class="game-card" style="--accent:#ffd200">
+          <a class="game-card-media" href="play/tower-of-hanoi/" aria-label="Play Tower of Hanoi online">
+            <span class="game-card-badge">Logic Puzzle</span>
+            <img src="assets/games/tower-of-hanoi.webp" alt="Tower of Hanoi arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/tower-of-hanoi/">Tower of Hanoi</a></h3>
+              <span class="game-mode-tag">1P · 3–7 Disks</span>
+            </div>
+            <p>Solve the classic recursive disk puzzle from 3 to 7 disks — or watch the optimal auto-solver.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>7+</b></span>
+            <a class="play-pill" href="play/tower-of-hanoi/">Play Now →</a>
+          </div>
+        </article>        <article class="game-card" style="--accent:#6bcb77">
+          <a class="game-card-media" href="play/sudoku/" aria-label="Play Sudoku online">
+            <span class="game-card-badge">Logic Puzzle</span>
+            <img src="assets/games/sudoku.webp" alt="Sudoku arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/sudoku/">Sudoku</a></h3>
+              <span class="game-mode-tag">1P · 3 Levels</span>
+            </div>
+            <p>Distraction-free 9×9 Sudoku with fresh puzzles, pencil notes, hints, undo, and timer.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>8+</b></span>
+            <a class="play-pill" href="play/sudoku/">Play Now →</a>
+          </div>
+        </article>        <article class="game-card" style="--accent:#b44cff">
+          <a class="game-card-media" href="play/maze/" aria-label="Play Maze online">
+            <span class="game-card-badge">Maze Puzzle</span>
+            <img src="assets/games/maze.webp" alt="Maze arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/maze/">Maze</a></h3>
+              <span class="game-mode-tag">1P · 200 Levels</span>
+            </div>
+            <p>Navigate 200 seeded labyrinth levels with trail glow, loops, and a BFS shortest-path Hint.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>4+</b></span>
+            <a class="play-pill" href="play/maze/">Play Now →</a>
+          </div>
+        </article>        <article class="game-card" style="--accent:#ff4d6d">
+          <a class="game-card-media" href="play/cap-sort/" aria-label="Play Cap Sort online">
+            <span class="game-card-badge">Color Puzzle</span>
+            <img src="assets/games/cap-sort.webp" alt="Cap Sort arcade game artwork" width="320" height="320" loading="lazy">
+          </a>
+          <div class="game-card-meta">
+            <div class="game-card-top">
+              <h3><a href="play/cap-sort/">Cap Sort</a></h3>
+              <span class="game-mode-tag">1P · Endless</span>
+            </div>
+            <p>Relaxing offline color-and-symbol cap sorting puzzle with Undo, +1 Tube helper, and endless levels.</p>
+          </div>
+          <div class="game-card-foot">
+            <span class="game-card-stat">Ages <b>5+</b></span>
+            <a class="play-pill" href="play/cap-sort/">Play Now →</a>
+          </div>
+        </article>
+        </div>
+
+        <div style="text-align:center;margin-top:34px">
+          <a class="btn btn-play" href="play/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg> Open Full Web Arcade</a>
+        </div>
       </div>
-    </footer>
-  </body>
+    </section>
+
+    <hr class="neon-rule">
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Built to Feel Crisp</span>
+          <h2>Why Players Choose Retro Games</h2>
+          <p>Nostalgic gameplay without bloated 3D engines, mandatory logins, or messy downloads.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal" style="--accent:var(--cyan)">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 2 20 20M8.5 16.5a5 5 0 0 1 7 0M2 8.82a15 15 0 0 1 4.17-2.65M10.66 5c4.01-.36 8.14.9 11.34 3.76M16.85 11.25a10 10 0 0 1 2.22 1.68M5 12.86a10 10 0 0 1 5.17-2.69M12 20h.01"/></svg></div>
+            <h3>Offline-First Play</h3>
+            <p>Play anywhere without WiFi. All 11 browser games run locally in JS; on Android, 10 classics run natively offline with SQLite persistence (Cap Sort uses an in-app web view).</p>
+          </article>
+          <article class="feature-card reveal" style="--accent:var(--pink)">
+            <div class="feature-icon" style="color:var(--pink);background:rgba(var(--pink-rgb),.1);border-color:rgba(var(--pink-rgb),.3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3>Pass-and-Play Multiplayer</h3>
+            <p>Share one phone or laptop in 2-player &amp; 4-player Ludo, 2-player Tic Tac Toe, and 2-player Dots &amp; Boxes — zero hotspots or pairing needed.</p>
+          </article>
+          <article class="feature-card reveal" style="--accent:var(--gold)">
+            <div class="feature-icon" style="color:var(--gold);background:rgba(var(--gold-rgb),.1);border-color:rgba(var(--gold-rgb),.3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3m6-3v3M9 20v3m6-3v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></div>
+            <h3>Real Smart AI Opponents</h3>
+            <p>Face an unbeatable Minimax AI in Tic Tac Toe, a chain-aware bot in Dots &amp; Boxes, and a capture-hunting Ludo AI heuristic.</p>
+          </article>
+          <article class="feature-card reveal" style="--accent:var(--green)">
+            <div class="feature-icon" style="color:var(--green);background:rgba(var(--green-rgb),.1);border-color:rgba(var(--green-rgb),.3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"/></svg></div>
+            <h3>Kid-Friendly Voice Guide</h3>
+            <p>Built-in text-to-speech Read Aloud instructions and age-group support (Under 5, 6–8, 9–12) help young players learn rules independently.</p>
+          </article>
+          <article class="feature-card reveal" style="--accent:var(--purple)">
+            <div class="feature-icon" style="color:var(--purple);background:rgba(var(--purple-rgb),.1);border-color:rgba(var(--purple-rgb),.3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
+            <h3>Local High Scores &amp; History</h3>
+            <p>Track personal bests, wins, losses, and level progress automatically on your own device — zero cloud accounts or personal data collection.</p>
+          </article>
+          <article class="feature-card reveal" style="--accent:var(--orange)">
+            <div class="feature-icon" style="color:var(--orange);background:rgba(var(--orange-rgb),.1);border-color:rgba(var(--orange-rgb),.3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
+            <h3>Dark &amp; Light Arcade Themes</h3>
+            <p>Switch seamlessly between high-contrast obsidian neon dark mode and clean daylight mode across both the website and the Android app.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Matrix -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Honest Comparison</span>
+          <h2>One Hub vs Typical Game Installs</h2>
+          <p>Why bundling 11 clean classics beats juggling a dozen separate ad-heavy apps.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th class="hl">Retro Games (Web + Android)</th>
+                <th>Typical Ad-Heavy Bundles</th>
+                <th>11 Separate Apps</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Instant play in browser (no install)</td><td class="yes">Yes — all 11 games</td><td class="no">Rarely</td><td class="no">No</td></tr>
+              <tr><td>Account / sign-in required</td><td class="yes">Never</td><td class="no">Often forced</td><td class="no">Multiple logins</td></tr>
+              <tr><td>Local 2P &amp; 4P pass-and-play</td><td class="yes">Ludo, Tic Tac Toe, Dots &amp; Boxes</td><td class="no">Usually online-only</td><td class="no">Varies by app</td></tr>
+              <tr><td>Kid-friendly TTS read-aloud rules</td><td class="yes">Built-in (Web + App)</td><td class="no">No</td><td class="no">No</td></tr>
+              <tr><td>Consistent Dark &amp; Light theme</td><td class="yes">Yes</td><td class="no">Inconsistent</td><td class="no">Different per app</td></tr>
+              <tr><td>Unbeatable Minimax &amp; BFS Hints</td><td class="yes">Yes + Hanoi Auto-Solve</td><td class="no">Locked behind paywalls</td><td class="no">Rare</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Highlights -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Strategy &amp; Guides</span>
+          <h2>Level Up From the Retro Games Blog</h2>
+          <p>Practical tactics, winning formulas, algorithm deep-dives, and parent guides for every game in the arcade.</p>
+        </div>
+        <div class="blog-grid">
+                  <a class="blog-card" href="blog/best-offline-games-android-no-wifi.html" style="--accent:#4ecdc4">
+          <span class="blog-cat">Offline Gaming</span>
+          <h3>Best Offline Games for Android With No WiFi (2026 Guide)</h3>
+          <p>Looking for fun offline games that work on flights, commutes, and low-signal areas? Here are 11 lightweight classic arcade, board, and puzzle games you can play with zero WiFi.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-30 · 6 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="blog/how-to-win-2048-corner-strategy.html" style="--accent:#ff6b35">
+          <span class="blog-cat">Strategy</span>
+          <h3>How to Beat 2048: The Corner Strategy Explained Step by Step</h3>
+          <p>Stop losing at 512! Learn the proven corner strategy, snake chain ordering, and common traps to consistently reach the 2048 and 4096 tiles.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-28 · 5 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="blog/classic-snake-game-tips-high-score.html" style="--accent:#ff4d6d">
+          <span class="blog-cat">Strategy</span>
+          <h3>Snake Game Tips: How to Fill the Grid and Beat Your High Score</h3>
+          <p>Master classic Snake with zigzag pathing, safe wall-hugging, corner turn timing, and golden berry risk management.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-26 · 5 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="blog/ludo-rules-strategy-guide-win-more.html" style="--accent:#38bdf8">
+          <span class="blog-cat">Strategy</span>
+          <h3>Ludo Rules &amp; Winning Strategy Guide (vs AI, 2-Player &amp; 4-Player)</h3>
+          <p>Complete Ludo rules (safe stars, 3-sixes rule, captures, home lane) plus smart risk-management tactics to win more 2-player, 4-player, and vs-AI matches.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-24 · 6 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="blog/tic-tac-toe-minimax-ai-never-lose.html" style="--accent:#4ecdc4">
+          <span class="blog-cat">Strategy</span>
+          <h3>How to Never Lose at Tic Tac Toe (And How Minimax AI Works)</h3>
+          <p>Learn the simple corner-and-fork rules so you never lose at Tic Tac Toe, plus a clean visual explanation of the Minimax algorithm powering our unbeatable AI.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-22 · 6 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="blog/tower-of-hanoi-formula-explained.html" style="--accent:#ffd200">
+          <span class="blog-cat">Brain &amp; Kids</span>
+          <h3>Tower of Hanoi Formula Explained: Solving 3 to 7 Disks in Minimum Moves</h3>
+          <p>Understand the exact Tower of Hanoi formula, why minimum moves double each disk, the odd/even starting peg rule, and how recursion solves 3 to 7 disks effortlessly.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-20 · 5 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>
+        </div>
+        <div style="text-align:center;margin-top:32px">
+          <a class="btn btn-secondary" href="blog/">Browse All 14 Strategy Guides →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Everything players and parents ask before playing online or installing on Android.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Is Retro Games completely free to play on the web and Android?</summary>
+            <div class="faq-answer">Yes. All 11 classic games are free to play right inside your browser in our <a href='play/'>Web Arcade</a> with no signup, no downloads, and zero pop-up ads. The Android app is also available free on Google Play.</div>
+          </details><details class="faq-item">
+            <summary>Which games are included in Retro Games?</summary>
+            <div class="faq-answer">Retro Games bundles 11 timeless arcade, board, and brain puzzle classics: Flappy Bird, Snake, 2048, Simon Says, Tic Tac Toe, Ludo, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze (200 levels), and Cap Sort.</div>
+          </details><details class="faq-item">
+            <summary>Does Retro Games work offline with no WiFi?</summary>
+            <div class="faq-answer">Yes. On the web arcade, all 11 games run locally in your browser with saved high scores in localStorage. On Android, 10 games run completely offline natively using local SQLite storage and audio assets; Cap Sort currently uses an in-app web view.</div>
+          </details><details class="faq-item">
+            <summary>Can two or four people play together on one phone?</summary>
+            <div class="faq-answer">Yes! Ludo supports 2-player and 4-player local pass-and-play (plus vs AI), while Tic Tac Toe and Dots &amp; Boxes both include local 2-player modes alongside smart AI opponents.</div>
+          </details><details class="faq-item">
+            <summary>Is Retro Games safe and kid-friendly?</summary>
+            <div class="faq-answer">Yes. The Android app includes zero account walls, age-group tips (Under 5, 6–8, 9–12), optional text-to-speech read-aloud rules, and gentle sound effects. Both web and mobile apps store progress strictly on your own device.</div>
+          </details><details class="faq-item">
+            <summary>Do I need to create an account to save high scores?</summary>
+            <div class="faq-answer">No account or email is ever needed. On the web, your best scores, wins, losses, and maze/cap-sort level progress save automatically in your browser's localStorage. On Android, profiles and match history live in a local SQLite database.</div>
+          </details><details class="faq-item">
+            <summary>How do I play the games with a keyboard or touchscreen?</summary>
+            <div class="faq-answer">Every playable game automatically adapts: desktop players get Arrow/WASD keys, Spacebar, number keys (1–4 for Simon Says, 1–9 for Sudoku), and mouse controls, while mobile players get touch swipes, tap controls, and an on-screen D-pad.</div>
+          </details><details class="faq-item">
+            <summary>What makes Retro Games different from typical mobile arcade apps?</summary>
+            <div class="faq-answer">Instead of bloated 3D assets, forced online logins, or downloading 11 separate apps, Retro Games gives you a lightweight, unified neon arcade with crisp Light &amp; Dark themes, real AI opponents, stats tracking, and instant web play.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="cta-banner">
+          <span class="eyebrow"><span class="dot"></span> Ready Player One</span>
+          <h2>Play Right Now — Or Carry All 11 Games in Your Pocket</h2>
+          <p>Start a round of Snake, 2048, Ludo, or Sudoku in seconds in the Web Arcade, or download Retro Games on Android for daily offline fun.</p>
+          <div class="hero-actions" style="justify-content:center">
+            <a class="btn btn-play" href="play/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg> Launch Web Arcade</a>
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ramascript.retro_games" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .55.45 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zm-4.97-5.84 1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.48a7.47 7.47 0 0 0-5.3 0L7.87.16a.5.5 0 0 0-.7.7l1.3 1.3A6.48 6.48 0 0 0 6 7h12a6.48 6.48 0 0 0-2.47-4.84zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg> Download on Google Play</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img src="assets/logo.webp" alt="Retro Games logo" width="38" height="38" loading="lazy">
+            <span>Retro <span class="brand-accent">Games</span></span>
+          </a>
+          <p>11 timeless arcade, board, and puzzle classics. Play free in your browser or offline on Android — built with care by RamaScript.</p>
+          <a class="btn btn-secondary btn-sm" href="https://play.google.com/store/apps/details?id=com.ramascript.retro_games" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .55.45 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zm-4.97-5.84 1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.48a7.47 7.47 0 0 0-5.3 0L7.87.16a.5.5 0 0 0-.7.7l1.3 1.3A6.48 6.48 0 0 0 6 7h12a6.48 6.48 0 0 0-2.47-4.84zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg> Google Play</a>
+        </div>
+        <div class="footer-col">
+          <h3>Arcade</h3>
+          <ul>
+            <li><a href="play/">Web Arcade Hub</a></li>
+            <li><a href="play/snake/">Snake</a></li><li><a href="play/flappy-bird/">Flappy Bird</a></li><li><a href="play/2048/">2048</a></li><li><a href="play/ludo/">Ludo</a></li><li><a href="play/tic-tac-toe/">Tic Tac Toe</a></li><li><a href="play/dots-and-boxes/">Dots &amp; Boxes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Puzzles &amp; More</h3>
+          <ul>
+            <li><a href="play/simon-says/">Simon Says</a></li><li><a href="play/tower-of-hanoi/">Tower of Hanoi</a></li><li><a href="play/sudoku/">Sudoku</a></li><li><a href="play/maze/">Maze</a></li><li><a href="play/cap-sort/">Cap Sort</a></li>
+            <li><a href="blog/">All Strategy Guides</a></li>
+            <li><a href="blog/rss.xml">Blog RSS Feed</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>App &amp; Info</h3>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="llms.txt">LLMs Summary</a></li>
+            <li><a href="sitemap.xml">XML Sitemap</a></li>
+            <li><a href="https://play.google.com/store/apps/developer?id=RamaScript" target="_blank" rel="noopener">More RamaScript Apps</a></li>
+            <li><a href="mailto:ramascript.main@gmail.com">ramascript.main@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Retro Games by <a href="https://ramascript.com" target="_blank" rel="noopener">RamaScript</a>. All rights reserved.</span>
+        <span>v1.0.17 · Made for fast, distraction-free play.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
 </html>

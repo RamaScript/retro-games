@@ -1,0 +1,39 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://ramascript.com/retro-games/sitemap.xml
+
+# AI / LLM Discovery Feeds
+# https://ramascript.com/retro-games/llms.txt
+# https://ramascript.com/retro-games/llms-full.txt
+# https://ramascript.com/retro-games/app-info.json
+# https://ramascript.com/retro-games/faq.json
+# https://ramascript.com/retro-games/ai.txt
+# https://ramascript.com/retro-games/blog/rss.xml

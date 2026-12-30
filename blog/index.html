@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retro Games Blog — Strategy Guides, Offline Tips &amp; Classic Game Math</title>
+  <meta name="description" content="Read 14 practical guides covering 2048 corner strategy, Snake zigzag high scores, Ludo tactics, Minimax Tic Tac Toe AI, Tower of Hanoi formula, Sudoku techniques, and best offline Android games.">
+  <meta name="keywords" content="retro game strategy blog, offline android games guide, 2048 corner strategy, snake tips, ludo rules, minimax tic tac toe, sudoku guide">
+  <meta name="author" content="RamaScript">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#080912">
+  <meta name="application-name" content="Retro Games">
+  <link rel="canonical" href="https://ramascript.com/retro-games/blog/">
+  <link rel="alternate" type="text/plain" title="LLM Summary" href="https://ramascript.com/retro-games/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLM Full Knowledge Base" href="https://ramascript.com/retro-games/llms-full.txt">
+  <link rel="alternate" type="application/json" title="Retro Games Entity JSON" href="https://ramascript.com/retro-games/app-info.json">
+  <link rel="alternate" type="application/rss+xml" title="Retro Games Blog RSS" href="https://ramascript.com/retro-games/blog/rss.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Retro Games">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://ramascript.com/retro-games/blog/">
+  <meta property="og:title" content="Retro Games Blog — Strategy Guides, Offline Tips &amp; Classic Game Math">
+  <meta property="og:description" content="Read 14 practical guides covering 2048 corner strategy, Snake zigzag high scores, Ludo tactics, Minimax Tic Tac Toe AI, Tower of Hanoi formula, Sudoku techniques, and best offline Android games.">
+  <meta property="og:image" content="https://ramascript.com/retro-games/assets/og-banner.jpg">
+  <meta property="og:image:alt" content="Retro Games — 11 Classic Offline Arcade &amp; Puzzle Games">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Retro Games Blog — Strategy Guides, Offline Tips &amp; Classic Game Math">
+  <meta name="twitter:description" content="Read 14 practical guides covering 2048 corner strategy, Snake zigzag high scores, Ludo tactics, Minimax Tic Tac Toe AI, Tower of Hanoi formula, Sudoku techniques, and best offline Android games.">
+  <meta name="twitter:image" content="https://ramascript.com/retro-games/assets/og-banner.jpg">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../blog/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ramascript.com/retro-games/#website",
+      "name": "Retro Games",
+      "alternateName": "Retro Games: 11 Offline Games",
+      "url": "https://ramascript.com/retro-games/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://ramascript.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ramascript.com/#organization",
+      "name": "RamaScript",
+      "url": "https://ramascript.com",
+      "email": "ramascript.main@gmail.com",
+      "logo": "https://ramascript.com/retro-games/assets/icon-512.png",
+      "founder": {
+        "@id": "https://ramascript.com/#founder"
+      },
+      "sameAs": [
+        "https://github.com/RamaScript",
+        "https://x.com/RamaScript",
+        "https://play.google.com/store/apps/developer?id=RamaScript"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ramascript.com/#founder",
+      "name": "Ramanand Kumar",
+      "alternateName": "RamaScript",
+      "url": "https://ramascript.com"
+    },
+    {
+      "@type": "Blog",
+      "name": "Retro Games Blog — Strategy Guides, Math & Offline Gaming",
+      "url": "https://ramascript.com/retro-games/blog/",
+      "description": "Strategy guides, tips, algorithm explainers, and kid-friendly gaming articles for Snake, 2048, Flappy Bird, Ludo, Sudoku, Dots & Boxes, Tower of Hanoi, Maze, Simon Says, and Cap Sort.",
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Best Offline Games for Android With No WiFi (2026 Guide)",
+          "url": "https://ramascript.com/retro-games/blog/best-offline-games-android-no-wifi.html",
+          "datePublished": "2026-12-30",
+          "description": "Looking for fun offline games that work on flights, commutes, and low-signal areas? Here are 11 lightweight classic arcade, board, and puzzle games you can play with zero WiFi."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "How to Beat 2048: The Corner Strategy Explained Step by Step",
+          "url": "https://ramascript.com/retro-games/blog/how-to-win-2048-corner-strategy.html",
+          "datePublished": "2026-12-28",
+          "description": "Stop losing at 512! Learn the proven corner strategy, snake chain ordering, and common traps to consistently reach the 2048 and 4096 tiles."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Snake Game Tips: How to Fill the Grid and Beat Your High Score",
+          "url": "https://ramascript.com/retro-games/blog/classic-snake-game-tips-high-score.html",
+          "datePublished": "2026-12-26",
+          "description": "Master classic Snake with zigzag pathing, safe wall-hugging, corner turn timing, and golden berry risk management."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Ludo Rules & Winning Strategy Guide (vs AI, 2-Player & 4-Player)",
+          "url": "https://ramascript.com/retro-games/blog/ludo-rules-strategy-guide-win-more.html",
+          "datePublished": "2026-12-24",
+          "description": "Complete Ludo rules (safe stars, 3-sixes rule, captures, home lane) plus smart risk-management tactics to win more 2-player, 4-player, and vs-AI matches."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "How to Never Lose at Tic Tac Toe (And How Minimax AI Works)",
+          "url": "https://ramascript.com/retro-games/blog/tic-tac-toe-minimax-ai-never-lose.html",
+          "datePublished": "2026-12-22",
+          "description": "Learn the simple corner-and-fork rules so you never lose at Tic Tac Toe, plus a clean visual explanation of the Minimax algorithm powering our unbeatable AI."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Tower of Hanoi Formula Explained: Solving 3 to 7 Disks in Minimum Moves",
+          "url": "https://ramascript.com/retro-games/blog/tower-of-hanoi-formula-explained.html",
+          "datePublished": "2026-12-20",
+          "description": "Understand the exact Tower of Hanoi formula, why minimum moves double each disk, the odd/even starting peg rule, and how recursion solves 3 to 7 disks effortlessly."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Dots & Boxes Strategy: Double-Dealing, Parity & Winning Chains",
+          "url": "https://ramascript.com/retro-games/blog/dots-and-boxes-chain-strategy-guide.html",
+          "datePublished": "2026-12-18",
+          "description": "Stop losing the entire grid on the final move! Learn chain sacrifice, the double-dealing trick, and the parity rule that flips Dots &amp; Boxes matches."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Sudoku for Beginners: 7 Core Techniques to Solve Puzzles Faster",
+          "url": "https://ramascript.com/retro-games/blog/sudoku-beginners-guide-techniques.html",
+          "datePublished": "2026-12-16",
+          "description": "Go from guessing to pure logic! Learn cross-hatching, naked singles, hidden singles, pencil marks, pointing pairs, and naked pairs with clean examples."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Flappy Bird Tips: Rhythm, Focus & How to Beat Your Best Score",
+          "url": "https://ramascript.com/retro-games/blog/flappy-bird-reflex-tips-beat-score.html",
+          "datePublished": "2026-12-14",
+          "description": "Break past 10, 25, and 40+ pipes! Simple visual focus tricks, bottom-gap targeting, and rhythm breathing tips for Flappy Bird."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Why Simon Says Improves Working Memory (Plus Pattern Tips)",
+          "url": "https://ramascript.com/retro-games/blog/simon-says-memory-science-tips.html",
+          "datePublished": "2026-12-12",
+          "description": "How dual-coding colors and musical pitch strengthens working memory, plus chunking strategies to dramatically extend your Simon Says streak."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "How to Solve Any Maze Faster (Plus How Procedural Mazes Work)",
+          "url": "https://ramascript.com/retro-games/blog/maze-solving-algorithms-dfs-left-hand.html",
+          "datePublished": "2026-12-10",
+          "description": "Discover the wall-follower rule, reverse scanning from the exit, and how our 200-level maze generator uses seeded DFS and BFS pathfinding."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Best 2-Player Pass-and-Play Games on One Phone (No Internet)",
+          "url": "https://ramascript.com/retro-games/blog/best-2-player-pass-and-play-games-phone.html",
+          "datePublished": "2026-12-08",
+          "description": "No WiFi, no second phone needed. Enjoy Ludo (2P/4P), Tic Tac Toe, and Dots &amp; Boxes together on a single screen in seconds."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Screen Time That Teaches: Best Classic Puzzle Games by Age (5–12)",
+          "url": "https://ramascript.com/retro-games/blog/kid-friendly-puzzle-games-age-guide.html",
+          "datePublished": "2026-12-06",
+          "description": "A parent-friendly guide to picking calm, zero-addiction, offline classic games that build memory, logic, turn-taking, and spatial thinking for kids ages 4–12."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Color Sorting Puzzle Tips: How to Never Get Stuck in Cap Sort",
+          "url": "https://ramascript.com/retro-games/blog/color-sorting-puzzle-strategy-cap-sort.html",
+          "datePublished": "2026-12-04",
+          "description": "Master relaxing bottle-cap sorting puzzles! Learn empty-tube preservation, singleton awareness, undo recovery, and colorblind-friendly symbol matching."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramascript.com/retro-games/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramascript.com/retro-games/blog/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="../index.html">
+        <img src="../assets/logo.webp" alt="Retro Games logo" width="38" height="38">
+        <span>Retro <span class="brand-accent">Games</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../play/">Web Arcade</a>
+        <a href="../index.html#games">11 Games</a>
+        <a href="../index.html#features">Features</a>
+        <a href="../blog/" aria-current="page">Blog</a>
+        <a href="../index.html#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="icon-moon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="btn btn-play btn-sm hide-sm" href="../play/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg> Play Free</a>
+        <a class="btn btn-secondary btn-sm hide-sm" href="https://play.google.com/store/apps/details?id=com.ramascript.retro_games" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .55.45 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zm-4.97-5.84 1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.48a7.47 7.47 0 0 0-5.3 0L7.87.16a.5.5 0 0 0-.7.7l1.3 1.3A6.48 6.48 0 0 0 6 7h12a6.48 6.48 0 0 0-2.47-4.84zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg> App</a>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="../play/">Play Web Arcade (11 Games)</a>
+      <a href="../index.html#games">All Games</a>
+      <a href="../index.html#features">Features</a>
+      <a href="../blog/">Strategy Blog &amp; Guides</a>
+      <a href="../index.html#faq">FAQ</a>
+      <a href="https://play.google.com/store/apps/details?id=com.ramascript.retro_games" target="_blank" rel="noopener">Download on Google Play</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="blog-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Blog</span>
+        </nav>
+        <span class="eyebrow"><span class="dot"></span> Guides · Math · Strategy</span>
+        <h1>Retro Games Blog</h1>
+        <p>Actionable strategies, game math, algorithm deep-dives, and parent-friendly guides — every post links straight into a playable game so you can test each tip live.</p>
+      </div>
+    </section>
+
+    <section class="section-tight" style="padding-top:6px">
+      <div class="container">
+        <div class="filter-bar" data-filter-group="blog" role="toolbar" aria-label="Filter articles">
+          <button class="chip active" type="button" data-cat-btn="all" aria-pressed="true">All (14)</button>
+          <button class="chip" type="button" data-cat-btn="strategy" aria-pressed="false">Strategy</button>
+          <button class="chip" type="button" data-cat-btn="offline" aria-pressed="false">Offline Gaming</button>
+          <button class="chip" type="button" data-cat-btn="brain" aria-pressed="false">Brain &amp; Kids</button>
+          <button class="chip" type="button" data-cat-btn="dev" aria-pressed="false">Dev Notes</button>
+          <input class="search-input" type="search" data-filter-search="blog" placeholder="Search articles..." aria-label="Search blog posts">
+        </div>
+        <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 22px" data-filter-count="blog">Showing all 14</p>
+
+        <div class="blog-grid">
+                  <a class="blog-card" href="../blog/best-offline-games-android-no-wifi.html" style="--accent:#4ecdc4" data-filter-item="blog" data-cat="offline" data-search="Best Offline Games for Android With No WiFi (2026 Guide) Looking for fun offline games that work on flights, commutes, and low-signal areas? Here are 11 lightweight classic arcade, board, and puzzle games you can play with zero WiFi. Offline Gaming">
+          <span class="blog-cat">Offline Gaming</span>
+          <h3>Best Offline Games for Android With No WiFi (2026 Guide)</h3>
+          <p>Looking for fun offline games that work on flights, commutes, and low-signal areas? Here are 11 lightweight classic arcade, board, and puzzle games you can play with zero WiFi.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-30 · 6 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/how-to-win-2048-corner-strategy.html" style="--accent:#ff6b35" data-filter-item="blog" data-cat="strategy" data-search="How to Beat 2048: The Corner Strategy Explained Step by Step Stop losing at 512! Learn the proven corner strategy, snake chain ordering, and common traps to consistently reach the 2048 and 4096 tiles. Strategy">
+          <span class="blog-cat">Strategy</span>
+          <h3>How to Beat 2048: The Corner Strategy Explained Step by Step</h3>
+          <p>Stop losing at 512! Learn the proven corner strategy, snake chain ordering, and common traps to consistently reach the 2048 and 4096 tiles.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-28 · 5 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/classic-snake-game-tips-high-score.html" style="--accent:#ff4d6d" data-filter-item="blog" data-cat="strategy" data-search="Snake Game Tips: How to Fill the Grid and Beat Your High Score Master classic Snake with zigzag pathing, safe wall-hugging, corner turn timing, and golden berry risk management. Strategy">
+          <span class="blog-cat">Strategy</span>
+          <h3>Snake Game Tips: How to Fill the Grid and Beat Your High Score</h3>
+          <p>Master classic Snake with zigzag pathing, safe wall-hugging, corner turn timing, and golden berry risk management.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-26 · 5 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/ludo-rules-strategy-guide-win-more.html" style="--accent:#38bdf8" data-filter-item="blog" data-cat="strategy" data-search="Ludo Rules &amp; Winning Strategy Guide (vs AI, 2-Player &amp; 4-Player) Complete Ludo rules (safe stars, 3-sixes rule, captures, home lane) plus smart risk-management tactics to win more 2-player, 4-player, and vs-AI matches. Strategy">
+          <span class="blog-cat">Strategy</span>
+          <h3>Ludo Rules &amp; Winning Strategy Guide (vs AI, 2-Player &amp; 4-Player)</h3>
+          <p>Complete Ludo rules (safe stars, 3-sixes rule, captures, home lane) plus smart risk-management tactics to win more 2-player, 4-player, and vs-AI matches.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-24 · 6 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/tic-tac-toe-minimax-ai-never-lose.html" style="--accent:#4ecdc4" data-filter-item="blog" data-cat="strategy" data-search="How to Never Lose at Tic Tac Toe (And How Minimax AI Works) Learn the simple corner-and-fork rules so you never lose at Tic Tac Toe, plus a clean visual explanation of the Minimax algorithm powering our unbeatable AI. Strategy">
+          <span class="blog-cat">Strategy</span>
+          <h3>How to Never Lose at Tic Tac Toe (And How Minimax AI Works)</h3>
+          <p>Learn the simple corner-and-fork rules so you never lose at Tic Tac Toe, plus a clean visual explanation of the Minimax algorithm powering our unbeatable AI.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-22 · 6 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/tower-of-hanoi-formula-explained.html" style="--accent:#ffd200" data-filter-item="blog" data-cat="brain" data-search="Tower of Hanoi Formula Explained: Solving 3 to 7 Disks in Minimum Moves Understand the exact Tower of Hanoi formula, why minimum moves double each disk, the odd/even starting peg rule, and how recursion solves 3 to 7 disks effortlessly. Brain &amp;amp; Kids">
+          <span class="blog-cat">Brain &amp; Kids</span>
+          <h3>Tower of Hanoi Formula Explained: Solving 3 to 7 Disks in Minimum Moves</h3>
+          <p>Understand the exact Tower of Hanoi formula, why minimum moves double each disk, the odd/even starting peg rule, and how recursion solves 3 to 7 disks effortlessly.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-20 · 5 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/dots-and-boxes-chain-strategy-guide.html" style="--accent:#4ecdc4" data-filter-item="blog" data-cat="strategy" data-search="Dots &amp; Boxes Strategy: Double-Dealing, Parity &amp; Winning Chains Stop losing the entire grid on the final move! Learn chain sacrifice, the double-dealing trick, and the parity rule that flips Dots &amp;amp; Boxes matches. Strategy">
+          <span class="blog-cat">Strategy</span>
+          <h3>Dots &amp; Boxes Strategy: Double-Dealing, Parity &amp; Winning Chains</h3>
+          <p>Stop losing the entire grid on the final move! Learn chain sacrifice, the double-dealing trick, and the parity rule that flips Dots &amp;amp; Boxes matches.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-18 · 6 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/sudoku-beginners-guide-techniques.html" style="--accent:#6bcb77" data-filter-item="blog" data-cat="brain" data-search="Sudoku for Beginners: 7 Core Techniques to Solve Puzzles Faster Go from guessing to pure logic! Learn cross-hatching, naked singles, hidden singles, pencil marks, pointing pairs, and naked pairs with clean examples. Brain &amp;amp; Kids">
+          <span class="blog-cat">Brain &amp; Kids</span>
+          <h3>Sudoku for Beginners: 7 Core Techniques to Solve Puzzles Faster</h3>
+          <p>Go from guessing to pure logic! Learn cross-hatching, naked singles, hidden singles, pencil marks, pointing pairs, and naked pairs with clean examples.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-16 · 7 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/flappy-bird-reflex-tips-beat-score.html" style="--accent:#ffd200" data-filter-item="blog" data-cat="strategy" data-search="Flappy Bird Tips: Rhythm, Focus &amp; How to Beat Your Best Score Break past 10, 25, and 40+ pipes! Simple visual focus tricks, bottom-gap targeting, and rhythm breathing tips for Flappy Bird. Strategy">
+          <span class="blog-cat">Strategy</span>
+          <h3>Flappy Bird Tips: Rhythm, Focus &amp; How to Beat Your Best Score</h3>
+          <p>Break past 10, 25, and 40+ pipes! Simple visual focus tricks, bottom-gap targeting, and rhythm breathing tips for Flappy Bird.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-14 · 4 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/simon-says-memory-science-tips.html" style="--accent:#6bcb77" data-filter-item="blog" data-cat="brain" data-search="Why Simon Says Improves Working Memory (Plus Pattern Tips) How dual-coding colors and musical pitch strengthens working memory, plus chunking strategies to dramatically extend your Simon Says streak. Brain &amp;amp; Kids">
+          <span class="blog-cat">Brain &amp; Kids</span>
+          <h3>Why Simon Says Improves Working Memory (Plus Pattern Tips)</h3>
+          <p>How dual-coding colors and musical pitch strengthens working memory, plus chunking strategies to dramatically extend your Simon Says streak.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-12 · 5 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/maze-solving-algorithms-dfs-left-hand.html" style="--accent:#b44cff" data-filter-item="blog" data-cat="dev" data-search="How to Solve Any Maze Faster (Plus How Procedural Mazes Work) Discover the wall-follower rule, reverse scanning from the exit, and how our 200-level maze generator uses seeded DFS and BFS pathfinding. Dev Notes">
+          <span class="blog-cat">Dev Notes</span>
+          <h3>How to Solve Any Maze Faster (Plus How Procedural Mazes Work)</h3>
+          <p>Discover the wall-follower rule, reverse scanning from the exit, and how our 200-level maze generator uses seeded DFS and BFS pathfinding.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-10 · 6 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/best-2-player-pass-and-play-games-phone.html" style="--accent:#ff4d6d" data-filter-item="blog" data-cat="offline" data-search="Best 2-Player Pass-and-Play Games on One Phone (No Internet) No WiFi, no second phone needed. Enjoy Ludo (2P/4P), Tic Tac Toe, and Dots &amp;amp; Boxes together on a single screen in seconds. Offline Gaming">
+          <span class="blog-cat">Offline Gaming</span>
+          <h3>Best 2-Player Pass-and-Play Games on One Phone (No Internet)</h3>
+          <p>No WiFi, no second phone needed. Enjoy Ludo (2P/4P), Tic Tac Toe, and Dots &amp;amp; Boxes together on a single screen in seconds.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-08 · 4 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/kid-friendly-puzzle-games-age-guide.html" style="--accent:#4ecdc4" data-filter-item="blog" data-cat="brain" data-search="Screen Time That Teaches: Best Classic Puzzle Games by Age (5–12) A parent-friendly guide to picking calm, zero-addiction, offline classic games that build memory, logic, turn-taking, and spatial thinking for kids ages 4–12. Brain &amp;amp; Kids">
+          <span class="blog-cat">Brain &amp; Kids</span>
+          <h3>Screen Time That Teaches: Best Classic Puzzle Games by Age (5–12)</h3>
+          <p>A parent-friendly guide to picking calm, zero-addiction, offline classic games that build memory, logic, turn-taking, and spatial thinking for kids ages 4–12.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-06 · 5 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>        <a class="blog-card" href="../blog/color-sorting-puzzle-strategy-cap-sort.html" style="--accent:#ff4d6d" data-filter-item="blog" data-cat="strategy" data-search="Color Sorting Puzzle Tips: How to Never Get Stuck in Cap Sort Master relaxing bottle-cap sorting puzzles! Learn empty-tube preservation, singleton awareness, undo recovery, and colorblind-friendly symbol matching. Strategy">
+          <span class="blog-cat">Strategy</span>
+          <h3>Color Sorting Puzzle Tips: How to Never Get Stuck in Cap Sort</h3>
+          <p>Master relaxing bottle-cap sorting puzzles! Learn empty-tube preservation, singleton awareness, undo recovery, and colorblind-friendly symbol matching.</p>
+          <div class="blog-card-meta">
+            <span>2026-12-04 · 4 min read</span>
+            <span>Read guide →</span>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html">
+            <img src="../assets/logo.webp" alt="Retro Games logo" width="38" height="38" loading="lazy">
+            <span>Retro <span class="brand-accent">Games</span></span>
+          </a>
+          <p>11 timeless arcade, board, and puzzle classics. Play free in your browser or offline on Android — built with care by RamaScript.</p>
+          <a class="btn btn-secondary btn-sm" href="https://play.google.com/store/apps/details?id=com.ramascript.retro_games" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .55.45 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zm-4.97-5.84 1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.48a7.47 7.47 0 0 0-5.3 0L7.87.16a.5.5 0 0 0-.7.7l1.3 1.3A6.48 6.48 0 0 0 6 7h12a6.48 6.48 0 0 0-2.47-4.84zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg> Google Play</a>
+        </div>
+        <div class="footer-col">
+          <h3>Arcade</h3>
+          <ul>
+            <li><a href="../play/">Web Arcade Hub</a></li>
+            <li><a href="../play/snake/">Snake</a></li><li><a href="../play/flappy-bird/">Flappy Bird</a></li><li><a href="../play/2048/">2048</a></li><li><a href="../play/ludo/">Ludo</a></li><li><a href="../play/tic-tac-toe/">Tic Tac Toe</a></li><li><a href="../play/dots-and-boxes/">Dots &amp; Boxes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Puzzles &amp; More</h3>
+          <ul>
+            <li><a href="../play/simon-says/">Simon Says</a></li><li><a href="../play/tower-of-hanoi/">Tower of Hanoi</a></li><li><a href="../play/sudoku/">Sudoku</a></li><li><a href="../play/maze/">Maze</a></li><li><a href="../play/cap-sort/">Cap Sort</a></li>
+            <li><a href="../blog/">All Strategy Guides</a></li>
+            <li><a href="../blog/rss.xml">Blog RSS Feed</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>App &amp; Info</h3>
+          <ul>
+            <li><a href="../privacy.html">Privacy Policy</a></li>
+            <li><a href="../terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="../llms.txt">LLMs Summary</a></li>
+            <li><a href="../sitemap.xml">XML Sitemap</a></li>
+            <li><a href="https://play.google.com/store/apps/developer?id=RamaScript" target="_blank" rel="noopener">More RamaScript Apps</a></li>
+            <li><a href="mailto:ramascript.main@gmail.com">ramascript.main@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Retro Games by <a href="https://ramascript.com" target="_blank" rel="noopener">RamaScript</a>. All rights reserved.</span>
+        <span>v1.0.17 · Made for fast, distraction-free play.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js" defer></script>
+</body>
+</html>

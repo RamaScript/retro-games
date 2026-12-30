@@ -1,0 +1,117 @@
+{
+  "name": "Retro Games: 11 Offline Games",
+  "packageName": "com.ramascript.retro_games",
+  "version": "1.0.17",
+  "developer": {
+    "name": "RamaScript",
+    "founder": "Ramanand Kumar",
+    "url": "https://ramascript.com",
+    "email": "ramascript.main@gmail.com",
+    "playStoreDeveloperPage": "https://play.google.com/store/apps/developer?id=RamaScript"
+  },
+  "urls": {
+    "website": "https://ramascript.com/retro-games/",
+    "webArcade": "https://ramascript.com/retro-games/play/",
+    "blog": "https://ramascript.com/retro-games/blog/",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.ramascript.retro_games",
+    "github": "https://github.com/RamaScript/retro-games",
+    "privacyPolicy": "https://ramascript.com/retro-games/privacy.html",
+    "terms": "https://ramascript.com/retro-games/terms.html",
+    "sitemap": "https://ramascript.com/retro-games/sitemap.xml",
+    "rss": "https://ramascript.com/retro-games/blog/rss.xml",
+    "llmsTxt": "https://ramascript.com/retro-games/llms.txt",
+    "llmsFullTxt": "https://ramascript.com/retro-games/llms-full.txt",
+    "faqJson": "https://ramascript.com/retro-games/faq.json",
+    "ogImage": "https://ramascript.com/retro-games/assets/og-banner.jpg"
+  },
+  "games": [
+    {
+      "slug": "snake",
+      "title": "Snake",
+      "genre": "Arcade",
+      "modes": "1P \u00b7 3 Speeds",
+      "url": "https://ramascript.com/retro-games/play/snake/",
+      "summary": "Eat apples, dodge walls, chase golden +30 bonus berries across three speed modes."
+    },
+    {
+      "slug": "flappy-bird",
+      "title": "Flappy Bird",
+      "genre": "Reflex",
+      "modes": "1P \u00b7 3 Modes",
+      "url": "https://ramascript.com/retro-games/play/flappy-bird/",
+      "summary": "Rhythmic pixel reflex runner with three pipe difficulties and Bronze to Platinum medals."
+    },
+    {
+      "slug": "2048",
+      "title": "2048",
+      "genre": "Puzzle",
+      "modes": "1P \u00b7 Undo",
+      "url": "https://ramascript.com/retro-games/play/2048/",
+      "summary": "Slide and double matching tiles toward 2048 (and 4096!) with a built-in Undo button."
+    },
+    {
+      "slug": "ludo",
+      "title": "Ludo",
+      "genre": "Board Game",
+      "modes": "vs AI \u00b7 2P \u00b7 4P",
+      "url": "https://ramascript.com/retro-games/play/ludo/",
+      "summary": "Full 52-cell classic Ludo board with smart AI, 2-player, and 4-player local matches."
+    },
+    {
+      "slug": "tic-tac-toe",
+      "title": "Tic Tac Toe",
+      "genre": "Strategy",
+      "modes": "vs AI \u00b7 2P",
+      "url": "https://ramascript.com/retro-games/play/tic-tac-toe/",
+      "summary": "Battle an unbeatable Minimax AI, practice on Easy, or pass-and-play with a friend."
+    },
+    {
+      "slug": "dots-and-boxes",
+      "title": "Dots & Boxes",
+      "genre": "Strategy",
+      "modes": "vs AI \u00b7 2P",
+      "url": "https://ramascript.com/retro-games/play/dots-and-boxes/",
+      "summary": "Draw edges, complete boxes for bonus turns, and outsmart the chain-aware AI on 3\u00d73 to 5\u00d75 grids."
+    },
+    {
+      "slug": "simon-says",
+      "title": "Simon Says",
+      "genre": "Memory",
+      "modes": "1P \u00b7 2 Tempos",
+      "url": "https://ramascript.com/retro-games/play/simon-says/",
+      "summary": "Follow glowing color & musical tone sequences as the pattern grows every round."
+    },
+    {
+      "slug": "tower-of-hanoi",
+      "title": "Tower of Hanoi",
+      "genre": "Logic Puzzle",
+      "modes": "1P \u00b7 3\u20137 Disks",
+      "url": "https://ramascript.com/retro-games/play/tower-of-hanoi/",
+      "summary": "Solve the classic recursive disk puzzle from 3 to 7 disks \u2014 or watch the optimal auto-solver."
+    },
+    {
+      "slug": "sudoku",
+      "title": "Sudoku",
+      "genre": "Logic Puzzle",
+      "modes": "1P \u00b7 3 Levels",
+      "url": "https://ramascript.com/retro-games/play/sudoku/",
+      "summary": "Distraction-free 9\u00d79 Sudoku with fresh puzzles, pencil notes, hints, undo, and timer."
+    },
+    {
+      "slug": "maze",
+      "title": "Maze",
+      "genre": "Maze Puzzle",
+      "modes": "1P \u00b7 200 Levels",
+      "url": "https://ramascript.com/retro-games/play/maze/",
+      "summary": "Navigate 200 seeded labyrinth levels with trail glow, loops, and a BFS shortest-path Hint."
+    },
+    {
+      "slug": "cap-sort",
+      "title": "Cap Sort",
+      "genre": "Color Puzzle",
+      "modes": "1P \u00b7 Endless",
+      "url": "https://ramascript.com/retro-games/play/cap-sort/",
+      "summary": "Relaxing offline color-and-symbol cap sorting puzzle with Undo, +1 Tube helper, and endless levels."
+    }
+  ]
+}

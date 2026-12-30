@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Retro Games Blog — Strategy Guides &amp; Classic Game Tips</title>
+    <link>https://ramascript.com/retro-games/blog/</link>
+    <description>Practical winning strategies, math explainers, and offline gaming guides for Retro Games.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 30 Dec 2026 06:19:18 +0000</lastBuildDate>
+    <atom:link href="https://ramascript.com/retro-games/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Best Offline Games for Android With No WiFi (2026 Guide)</title>
+      <link>https://ramascript.com/retro-games/blog/best-offline-games-android-no-wifi.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/best-offline-games-android-no-wifi.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Looking for fun offline games that work on flights, commutes, and low-signal areas? Here are 11 lightweight classic arcade, board, and puzzle games you can play with zero WiFi.</description>
+      <category>Offline Gaming</category>
+    </item>
+    <item>
+      <title>How to Beat 2048: The Corner Strategy Explained Step by Step</title>
+      <link>https://ramascript.com/retro-games/blog/how-to-win-2048-corner-strategy.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/how-to-win-2048-corner-strategy.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Stop losing at 512! Learn the proven corner strategy, snake chain ordering, and common traps to consistently reach the 2048 and 4096 tiles.</description>
+      <category>Strategy</category>
+    </item>
+    <item>
+      <title>Snake Game Tips: How to Fill the Grid and Beat Your High Score</title>
+      <link>https://ramascript.com/retro-games/blog/classic-snake-game-tips-high-score.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/classic-snake-game-tips-high-score.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Master classic Snake with zigzag pathing, safe wall-hugging, corner turn timing, and golden berry risk management.</description>
+      <category>Strategy</category>
+    </item>
+    <item>
+      <title>Ludo Rules &amp; Winning Strategy Guide (vs AI, 2-Player &amp; 4-Player)</title>
+      <link>https://ramascript.com/retro-games/blog/ludo-rules-strategy-guide-win-more.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/ludo-rules-strategy-guide-win-more.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Complete Ludo rules (safe stars, 3-sixes rule, captures, home lane) plus smart risk-management tactics to win more 2-player, 4-player, and vs-AI matches.</description>
+      <category>Strategy</category>
+    </item>
+    <item>
+      <title>How to Never Lose at Tic Tac Toe (And How Minimax AI Works)</title>
+      <link>https://ramascript.com/retro-games/blog/tic-tac-toe-minimax-ai-never-lose.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/tic-tac-toe-minimax-ai-never-lose.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Learn the simple corner-and-fork rules so you never lose at Tic Tac Toe, plus a clean visual explanation of the Minimax algorithm powering our unbeatable AI.</description>
+      <category>Strategy</category>
+    </item>
+    <item>
+      <title>Tower of Hanoi Formula Explained: Solving 3 to 7 Disks in Minimum Moves</title>
+      <link>https://ramascript.com/retro-games/blog/tower-of-hanoi-formula-explained.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/tower-of-hanoi-formula-explained.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Understand the exact Tower of Hanoi formula, why minimum moves double each disk, the odd/even starting peg rule, and how recursion solves 3 to 7 disks effortlessly.</description>
+      <category>Brain &amp; Kids</category>
+    </item>
+    <item>
+      <title>Dots &amp; Boxes Strategy: Double-Dealing, Parity &amp; Winning Chains</title>
+      <link>https://ramascript.com/retro-games/blog/dots-and-boxes-chain-strategy-guide.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/dots-and-boxes-chain-strategy-guide.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Stop losing the entire grid on the final move! Learn chain sacrifice, the double-dealing trick, and the parity rule that flips Dots &amp;amp; Boxes matches.</description>
+      <category>Strategy</category>
+    </item>
+    <item>
+      <title>Sudoku for Beginners: 7 Core Techniques to Solve Puzzles Faster</title>
+      <link>https://ramascript.com/retro-games/blog/sudoku-beginners-guide-techniques.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/sudoku-beginners-guide-techniques.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Go from guessing to pure logic! Learn cross-hatching, naked singles, hidden singles, pencil marks, pointing pairs, and naked pairs with clean examples.</description>
+      <category>Brain &amp; Kids</category>
+    </item>
+    <item>
+      <title>Flappy Bird Tips: Rhythm, Focus &amp; How to Beat Your Best Score</title>
+      <link>https://ramascript.com/retro-games/blog/flappy-bird-reflex-tips-beat-score.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/flappy-bird-reflex-tips-beat-score.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Break past 10, 25, and 40+ pipes! Simple visual focus tricks, bottom-gap targeting, and rhythm breathing tips for Flappy Bird.</description>
+      <category>Strategy</category>
+    </item>
+    <item>
+      <title>Why Simon Says Improves Working Memory (Plus Pattern Tips)</title>
+      <link>https://ramascript.com/retro-games/blog/simon-says-memory-science-tips.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/simon-says-memory-science-tips.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>How dual-coding colors and musical pitch strengthens working memory, plus chunking strategies to dramatically extend your Simon Says streak.</description>
+      <category>Brain &amp; Kids</category>
+    </item>
+    <item>
+      <title>How to Solve Any Maze Faster (Plus How Procedural Mazes Work)</title>
+      <link>https://ramascript.com/retro-games/blog/maze-solving-algorithms-dfs-left-hand.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/maze-solving-algorithms-dfs-left-hand.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Discover the wall-follower rule, reverse scanning from the exit, and how our 200-level maze generator uses seeded DFS and BFS pathfinding.</description>
+      <category>Dev Notes</category>
+    </item>
+    <item>
+      <title>Best 2-Player Pass-and-Play Games on One Phone (No Internet)</title>
+      <link>https://ramascript.com/retro-games/blog/best-2-player-pass-and-play-games-phone.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/best-2-player-pass-and-play-games-phone.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>No WiFi, no second phone needed. Enjoy Ludo (2P/4P), Tic Tac Toe, and Dots &amp;amp; Boxes together on a single screen in seconds.</description>
+      <category>Offline Gaming</category>
+    </item>
+    <item>
+      <title>Screen Time That Teaches: Best Classic Puzzle Games by Age (5–12)</title>
+      <link>https://ramascript.com/retro-games/blog/kid-friendly-puzzle-games-age-guide.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/kid-friendly-puzzle-games-age-guide.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A parent-friendly guide to picking calm, zero-addiction, offline classic games that build memory, logic, turn-taking, and spatial thinking for kids ages 4–12.</description>
+      <category>Brain &amp; Kids</category>
+    </item>
+    <item>
+      <title>Color Sorting Puzzle Tips: How to Never Get Stuck in Cap Sort</title>
+      <link>https://ramascript.com/retro-games/blog/color-sorting-puzzle-strategy-cap-sort.html</link>
+      <guid isPermaLink="true">https://ramascript.com/retro-games/blog/color-sorting-puzzle-strategy-cap-sort.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Master relaxing bottle-cap sorting puzzles! Learn empty-tube preservation, singleton awareness, undo recovery, and colorblind-friendly symbol matching.</description>
+      <category>Strategy</category>
+    </item>
+  </channel>
+</rss>

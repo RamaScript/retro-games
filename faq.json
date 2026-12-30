@@ -1,0 +1,38 @@
+{
+  "name": "Retro Games FAQ",
+  "url": "https://ramascript.com/retro-games/#faq",
+  "questions": [
+    {
+      "question": "Is Retro Games completely free to play on the web and Android?",
+      "answer": "Yes. All 11 classic games are free to play right inside your browser in our <a href='play/'>Web Arcade</a> with no signup, no downloads, and zero pop-up ads. The Android app is also available free on Google Play."
+    },
+    {
+      "question": "Which games are included in Retro Games?",
+      "answer": "Retro Games bundles 11 timeless arcade, board, and brain puzzle classics: Flappy Bird, Snake, 2048, Simon Says, Tic Tac Toe, Ludo, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze (200 levels), and Cap Sort."
+    },
+    {
+      "question": "Does Retro Games work offline with no WiFi?",
+      "answer": "Yes. On the web arcade, all 11 games run locally in your browser with saved high scores in localStorage. On Android, 10 games run completely offline natively using local SQLite storage and audio assets; Cap Sort currently uses an in-app web view."
+    },
+    {
+      "question": "Can two or four people play together on one phone?",
+      "answer": "Yes! Ludo supports 2-player and 4-player local pass-and-play (plus vs AI), while Tic Tac Toe and Dots &amp; Boxes both include local 2-player modes alongside smart AI opponents."
+    },
+    {
+      "question": "Is Retro Games safe and kid-friendly?",
+      "answer": "Yes. The Android app includes zero account walls, age-group tips (Under 5, 6\u20138, 9\u201312), optional text-to-speech read-aloud rules, and gentle sound effects. Both web and mobile apps store progress strictly on your own device."
+    },
+    {
+      "question": "Do I need to create an account to save high scores?",
+      "answer": "No account or email is ever needed. On the web, your best scores, wins, losses, and maze/cap-sort level progress save automatically in your browser's localStorage. On Android, profiles and match history live in a local SQLite database."
+    },
+    {
+      "question": "How do I play the games with a keyboard or touchscreen?",
+      "answer": "Every playable game automatically adapts: desktop players get Arrow/WASD keys, Spacebar, number keys (1\u20134 for Simon Says, 1\u20139 for Sudoku), and mouse controls, while mobile players get touch swipes, tap controls, and an on-screen D-pad."
+    },
+    {
+      "question": "What makes Retro Games different from typical mobile arcade apps?",
+      "answer": "Instead of bloated 3D assets, forced online logins, or downloading 11 separate apps, Retro Games gives you a lightweight, unified neon arcade with crisp Light &amp; Dark themes, real AI opponents, stats tracking, and instant web play."
+    }
+  ]
+}

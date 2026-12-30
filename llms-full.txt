@@ -1,0 +1,251 @@
+# Retro Games — 11 Classic Offline Arcade & Puzzle Games
+
+> Free instant-play Web Arcade (https://ramascript.com/retro-games/play/) and lightweight Android app (https://play.google.com/store/apps/details?id=com.ramascript.retro_games) by RamaScript (Ramanand Kumar).
+
+## Key Facts
+- Developer: RamaScript (https://ramascript.com) · Contact: ramascript.main@gmail.com
+- Android Package: `com.ramascript.retro_games` (v1.0.17)
+- Price: Free, no account required, local storage for stats/high scores
+- Platforms: Web Browser (all 11 games run locally in JS) & Android (10 native offline games + Cap Sort web view)
+- Themes: Dark neon arcade (default) and high-contrast Light mode
+
+## Playable Games
+- [Snake](https://ramascript.com/retro-games/play/snake/): Eat apples, dodge walls, chase golden +30 bonus berries across three speed modes. (1P · 3 Speeds)
+- [Flappy Bird](https://ramascript.com/retro-games/play/flappy-bird/): Rhythmic pixel reflex runner with three pipe difficulties and Bronze to Platinum medals. (1P · 3 Modes)
+- [2048](https://ramascript.com/retro-games/play/2048/): Slide and double matching tiles toward 2048 (and 4096!) with a built-in Undo button. (1P · Undo)
+- [Ludo](https://ramascript.com/retro-games/play/ludo/): Full 52-cell classic Ludo board with smart AI, 2-player, and 4-player local matches. (vs AI · 2P · 4P)
+- [Tic Tac Toe](https://ramascript.com/retro-games/play/tic-tac-toe/): Battle an unbeatable Minimax AI, practice on Easy, or pass-and-play with a friend. (vs AI · 2P)
+- [Dots & Boxes](https://ramascript.com/retro-games/play/dots-and-boxes/): Draw edges, complete boxes for bonus turns, and outsmart the chain-aware AI on 3×3 to 5×5 grids. (vs AI · 2P)
+- [Simon Says](https://ramascript.com/retro-games/play/simon-says/): Follow glowing color & musical tone sequences as the pattern grows every round. (1P · 2 Tempos)
+- [Tower of Hanoi](https://ramascript.com/retro-games/play/tower-of-hanoi/): Solve the classic recursive disk puzzle from 3 to 7 disks — or watch the optimal auto-solver. (1P · 3–7 Disks)
+- [Sudoku](https://ramascript.com/retro-games/play/sudoku/): Distraction-free 9×9 Sudoku with fresh puzzles, pencil notes, hints, undo, and timer. (1P · 3 Levels)
+- [Maze](https://ramascript.com/retro-games/play/maze/): Navigate 200 seeded labyrinth levels with trail glow, loops, and a BFS shortest-path Hint. (1P · 200 Levels)
+- [Cap Sort](https://ramascript.com/retro-games/play/cap-sort/): Relaxing offline color-and-symbol cap sorting puzzle with Undo, +1 Tube helper, and endless levels. (1P · Endless)
+
+## Strategy Guides & Blog
+- [Best Offline Games for Android With No WiFi (2026 Guide)](https://ramascript.com/retro-games/blog/best-offline-games-android-no-wifi.html): Looking for fun offline games that work on flights, commutes, and low-signal areas? Here are 11 lightweight classic arcade, board, and puzzle games you can play with zero WiFi.
+- [How to Beat 2048: The Corner Strategy Explained Step by Step](https://ramascript.com/retro-games/blog/how-to-win-2048-corner-strategy.html): Stop losing at 512! Learn the proven corner strategy, snake chain ordering, and common traps to consistently reach the 2048 and 4096 tiles.
+- [Snake Game Tips: How to Fill the Grid and Beat Your High Score](https://ramascript.com/retro-games/blog/classic-snake-game-tips-high-score.html): Master classic Snake with zigzag pathing, safe wall-hugging, corner turn timing, and golden berry risk management.
+- [Ludo Rules & Winning Strategy Guide (vs AI, 2-Player & 4-Player)](https://ramascript.com/retro-games/blog/ludo-rules-strategy-guide-win-more.html): Complete Ludo rules (safe stars, 3-sixes rule, captures, home lane) plus smart risk-management tactics to win more 2-player, 4-player, and vs-AI matches.
+- [How to Never Lose at Tic Tac Toe (And How Minimax AI Works)](https://ramascript.com/retro-games/blog/tic-tac-toe-minimax-ai-never-lose.html): Learn the simple corner-and-fork rules so you never lose at Tic Tac Toe, plus a clean visual explanation of the Minimax algorithm powering our unbeatable AI.
+- [Tower of Hanoi Formula Explained: Solving 3 to 7 Disks in Minimum Moves](https://ramascript.com/retro-games/blog/tower-of-hanoi-formula-explained.html): Understand the exact Tower of Hanoi formula, why minimum moves double each disk, the odd/even starting peg rule, and how recursion solves 3 to 7 disks effortlessly.
+- [Dots & Boxes Strategy: Double-Dealing, Parity & Winning Chains](https://ramascript.com/retro-games/blog/dots-and-boxes-chain-strategy-guide.html): Stop losing the entire grid on the final move! Learn chain sacrifice, the double-dealing trick, and the parity rule that flips Dots &amp; Boxes matches.
+- [Sudoku for Beginners: 7 Core Techniques to Solve Puzzles Faster](https://ramascript.com/retro-games/blog/sudoku-beginners-guide-techniques.html): Go from guessing to pure logic! Learn cross-hatching, naked singles, hidden singles, pencil marks, pointing pairs, and naked pairs with clean examples.
+- [Flappy Bird Tips: Rhythm, Focus & How to Beat Your Best Score](https://ramascript.com/retro-games/blog/flappy-bird-reflex-tips-beat-score.html): Break past 10, 25, and 40+ pipes! Simple visual focus tricks, bottom-gap targeting, and rhythm breathing tips for Flappy Bird.
+- [Why Simon Says Improves Working Memory (Plus Pattern Tips)](https://ramascript.com/retro-games/blog/simon-says-memory-science-tips.html): How dual-coding colors and musical pitch strengthens working memory, plus chunking strategies to dramatically extend your Simon Says streak.
+- [How to Solve Any Maze Faster (Plus How Procedural Mazes Work)](https://ramascript.com/retro-games/blog/maze-solving-algorithms-dfs-left-hand.html): Discover the wall-follower rule, reverse scanning from the exit, and how our 200-level maze generator uses seeded DFS and BFS pathfinding.
+- [Best 2-Player Pass-and-Play Games on One Phone (No Internet)](https://ramascript.com/retro-games/blog/best-2-player-pass-and-play-games-phone.html): No WiFi, no second phone needed. Enjoy Ludo (2P/4P), Tic Tac Toe, and Dots &amp; Boxes together on a single screen in seconds.
+- [Screen Time That Teaches: Best Classic Puzzle Games by Age (5–12)](https://ramascript.com/retro-games/blog/kid-friendly-puzzle-games-age-guide.html): A parent-friendly guide to picking calm, zero-addiction, offline classic games that build memory, logic, turn-taking, and spatial thinking for kids ages 4–12.
+- [Color Sorting Puzzle Tips: How to Never Get Stuck in Cap Sort](https://ramascript.com/retro-games/blog/color-sorting-puzzle-strategy-cap-sort.html): Master relaxing bottle-cap sorting puzzles! Learn empty-tube preservation, singleton awareness, undo recovery, and colorblind-friendly symbol matching.
+
+## Links
+- Web Arcade Hub: https://ramascript.com/retro-games/play/
+- Google Play Listing: https://play.google.com/store/apps/details?id=com.ramascript.retro_games
+- Entity JSON: https://ramascript.com/retro-games/app-info.json
+- Full Knowledge Base: https://ramascript.com/retro-games/llms-full.txt
+- Privacy Policy: https://ramascript.com/retro-games/privacy.html
+
+
+## Detailed Game Rules & Strategies
+
+### Snake (https://ramascript.com/retro-games/play/snake/)
+
+- Genre: Arcade | Modes: 1P · 3 Speeds | Ages: 5+
+
+- How to play:
+  - Press Start Snake or tap any direction key to launch.
+  - Guide the snake to eat red apples (+10 points, grows by 1 segment).
+  - Grab flashing golden berries (+30 points) before they disappear.
+  - Avoid hitting your own tail. Toggle Solid or Wrap walls in the toolbar.
+  - Beat your local high score — saved automatically in your browser.
+
+- Tips:
+  - Use a wide zigzag (Hamiltonian) pattern once your snake covers half the grid.
+  - Hug the outer wall cleanly instead of cutting across the middle.
+  - Drop to Slow speed first to master sharp 180-degree corner reversals.
+  - Turn on Wrap Walls for relaxed marathon runs without edge crashes.
+
+### Flappy Bird (https://ramascript.com/retro-games/play/flappy-bird/)
+
+- Genre: Reflex | Modes: 1P · 3 Modes | Ages: 6+
+
+- How to play:
+  - Pick Easy, Normal, or Hard difficulty in the top toolbar.
+  - Click, tap, or press Space / Up Arrow to flap the bird upward.
+  - Time gentle taps to glide through the center of each pipe gap.
+  - Every pipe pair cleared earns 1 point and builds your medal rank.
+  - Earn Bronze (5), Silver (12), Gold (25), and Platinum (40+) medals.
+
+- Tips:
+  - Aim for the lower third of the gap — gravity pulls down more predictably than emergency upward dives.
+  - Keep a calm, consistent tap rhythm rather than rapid panic taps.
+  - Focus your eyes on the NEXT pipe gap instead of staring at the bird sprite.
+
+### 2048 (https://ramascript.com/retro-games/play/2048/)
+
+- Genre: Puzzle | Modes: 1P · Undo | Ages: 7+
+
+- How to play:
+  - Slide all tiles left, right, up, or down using arrows, WASD, or swipe.
+  - Two tiles with the same number merge into a single doubled tile (2+2=4, 4+4=8).
+  - A new 2 (90% chance) or 4 (10% chance) spawns after each valid move.
+  - Hit Undo if you accidentally break your corner chain.
+  - Reach 2048 to win — then tap Keep Playing to chase 4096!
+
+- Tips:
+  - Lock your largest tile into a single corner (e.g., bottom-left) and rarely move away from it.
+  - Keep the bottom row completely filled so unwanted slides cannot shift your corner tile.
+  - Build a descending snake order along rows: 512 → 256 → 128 → 64.
+
+### Ludo (https://ramascript.com/retro-games/play/ludo/)
+
+- Genre: Board Game | Modes: vs AI · 2P · 4P | Ages: 6+
+
+- How to play:
+  - Select vs AI (Red vs Yellow bot), 2P, or 4P local pass-and-play.
+  - Click Roll Dice on your turn. Rolling a 6 frees a token from your yard.
+  - Tap a glowing token to advance it around the 52-cell track.
+  - Star cells are safe zones — landing on an opponent anywhere else sends them home and grants a bonus roll.
+  - Rolling three consecutive 6s skips your turn. Bring all 4 tokens home to win!
+
+- Tips:
+  - Bring at least 2 tokens out early so a single capture never wipes out your turn tempo.
+  - Park tokens on star cells whenever opponents are 1–6 steps behind you.
+  - Prioritize chasing lone enemy tokens with a safe retreat route afterward.
+
+### Tic Tac Toe (https://ramascript.com/retro-games/play/tic-tac-toe/)
+
+- Genre: Strategy | Modes: vs AI · 2P | Ages: 4+
+
+- How to play:
+  - Choose Unbeatable AI, Easy AI, or 2 Players from the mode toggle.
+  - Click or tap an empty tile to place your mark.
+  - Connect three in a row horizontally, vertically, or diagonally to win.
+  - Session wins, draws, and losses update live at the top.
+
+- Tips:
+  - Open in a corner or the center square — edge openings allow more forced forks.
+  - Against Unbeatable AI, your best mathematical outcome is a draw — watch how it blocks every fork!
+  - Always look two moves ahead for simultaneous dual-threat forks.
+
+### Dots & Boxes (https://ramascript.com/retro-games/play/dots-and-boxes/)
+
+- Genre: Strategy | Modes: vs AI · 2P | Ages: 6+
+
+- How to play:
+  - Pick a 3×3, 4×4, or 5×5 box grid and toggle vs AI or 2 Players.
+  - Click or tap between any two adjacent dots to claim that edge.
+  - Completing the fourth side of a box fills it with your color and grants a bonus turn.
+  - The player owning the most boxes once every edge is drawn wins.
+
+- Tips:
+  - Never draw the 3rd edge of a box unless it forces a winning chain trade.
+  - Count long chains carefully — sacrificing 2 boxes at the end of a chain (the double-dealing rule) hands you control of the next bigger chain!
+  - Start on 3×3 to see chain parity clearly before advancing to 5×5.
+
+### Simon Says (https://ramascript.com/retro-games/play/simon-says/)
+
+- Genre: Memory | Modes: 1P · 2 Tempos | Ages: 4+
+
+- How to play:
+  - Select Classic or Fast tempo, then click Start.
+  - Watch the pads flash and listen to the harmonic note assigned to each pad.
+  - Repeat the exact sequence from step 1 to the newest color.
+  - Tap with mouse/touch or press number keys 1, 2, 3, and 4.
+  - One wrong tap ends the streak and records your best round.
+
+- Tips:
+  - Chunk long sequences into groups of 3 or 4 colors (like phone numbers).
+  - Keep Sound On — pairing visual flashes with musical pitch doubles recall accuracy.
+  - Say the colors softly or trace the pad rhythm with your fingers.
+
+### Tower of Hanoi (https://ramascript.com/retro-games/play/tower-of-hanoi/)
+
+- Genre: Logic Puzzle | Modes: 1P · 3–7 Disks | Ages: 7+
+
+- How to play:
+  - Pick 3, 4, 5, 6, or 7 disks at the top.
+  - Click or tap any tower to lift its top disk, then tap a destination tower.
+  - Never place a larger disk on top of a smaller disk.
+  - Try to match the optimal move count shown in the HUD: 2ⁿ − 1.
+  - Curious how recursion works? Click Auto Solve to watch the optimal sequence live.
+
+- Tips:
+  - For an ODD number of disks, move the smallest disk to your target peg first; for EVEN, move it to the spare peg first.
+  - Alternate moving the smallest disk every other turn with the only other legal move.
+  - Think recursively: to move 5 disks to C, first move 4 disks onto B!
+
+### Sudoku (https://ramascript.com/retro-games/play/sudoku/)
+
+- Genre: Logic Puzzle | Modes: 1P · 3 Levels | Ages: 8+
+
+- How to play:
+  - Choose Easy (38 clues), Medium (31 clues), or Hard (25 clues).
+  - Select any cell and fill digits 1–9 using your keyboard or on-screen number pad.
+  - Toggle Notes to jot small pencil candidates inside uncertain cells.
+  - Use Undo to step back or Hint to reveal a single correct cell.
+  - Complete the entire 9×9 grid with every row, column, and 3×3 box containing 1–9 once.
+
+- Tips:
+  - Scan for the digit that appears most often across the grid to place easy singles first.
+  - Always look for hidden singles inside nearly completed 3×3 boxes.
+  - Use Notes on Hard puzzles to spot naked pairs and pointing candidates.
+
+### Maze (https://ramascript.com/retro-games/play/maze/)
+
+- Genre: Maze Puzzle | Modes: 1P · 200 Levels | Ages: 4+
+
+- How to play:
+  - Start at the glowing purple dot in the top-left corner.
+  - Move through open corridors toward the green exit at the bottom-right.
+  - Use Arrow keys, WASD, touch swipes, or the on-screen D-pad.
+  - Tap Hint anytime to overlay the optimal BFS shortest path in gold.
+  - Use −1 / +1 to jump between all 200 seeded labyrinth levels — progress saves locally!
+
+- Tips:
+  - On early perfect mazes (zero loops), following the left or right wall always reaches the exit.
+  - Scan backward from the green exit for 2 seconds before moving to skip dead-end branches.
+  - Watch your glowing trail to avoid retracing corridors on larger looped levels.
+
+### Cap Sort (https://ramascript.com/retro-games/play/cap-sort/)
+
+- Genre: Color Puzzle | Modes: 1P · Endless | Ages: 5+
+
+- How to play:
+  - Tap any tube to select its top group of matching caps.
+  - Tap another tube with the same top color (or an empty tube) to pour them over.
+  - Every cap has both a high-contrast color and a distinct symbol for easy recognition.
+  - Use Undo to reverse mistakes or tap +1 Tube for an extra buffer stack.
+  - Complete every tube with 4 matching caps to advance to the next level!
+
+- Tips:
+  - Try to empty one full buffer tube as early as possible — empty tubes are your superpower.
+  - Never bury a cap you only have 1 visible copy of beneath deep mismatched stacks.
+  - Save the +1 Tube button for harder 6- and 7-color stages.
+
+
+## Frequently Asked Questions
+
+**Q: Is Retro Games completely free to play on the web and Android?**
+A: Yes. All 11 classic games are free to play right inside your browser in our <a href='play/'>Web Arcade</a> with no signup, no downloads, and zero pop-up ads. The Android app is also available free on Google Play.
+
+**Q: Which games are included in Retro Games?**
+A: Retro Games bundles 11 timeless arcade, board, and brain puzzle classics: Flappy Bird, Snake, 2048, Simon Says, Tic Tac Toe, Ludo, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze (200 levels), and Cap Sort.
+
+**Q: Does Retro Games work offline with no WiFi?**
+A: Yes. On the web arcade, all 11 games run locally in your browser with saved high scores in localStorage. On Android, 10 games run completely offline natively using local SQLite storage and audio assets; Cap Sort currently uses an in-app web view.
+
+**Q: Can two or four people play together on one phone?**
+A: Yes! Ludo supports 2-player and 4-player local pass-and-play (plus vs AI), while Tic Tac Toe and Dots &amp; Boxes both include local 2-player modes alongside smart AI opponents.
+
+**Q: Is Retro Games safe and kid-friendly?**
+A: Yes. The Android app includes zero account walls, age-group tips (Under 5, 6–8, 9–12), optional text-to-speech read-aloud rules, and gentle sound effects. Both web and mobile apps store progress strictly on your own device.
+
+**Q: Do I need to create an account to save high scores?**
+A: No account or email is ever needed. On the web, your best scores, wins, losses, and maze/cap-sort level progress save automatically in your browser's localStorage. On Android, profiles and match history live in a local SQLite database.
+
+**Q: How do I play the games with a keyboard or touchscreen?**
+A: Every playable game automatically adapts: desktop players get Arrow/WASD keys, Spacebar, number keys (1–4 for Simon Says, 1–9 for Sudoku), and mouse controls, while mobile players get touch swipes, tap controls, and an on-screen D-pad.
+
+**Q: What makes Retro Games different from typical mobile arcade apps?**
+A: Instead of bloated 3D assets, forced online logins, or downloading 11 separate apps, Retro Games gives you a lightweight, unified neon arcade with crisp Light &amp; Dark themes, real AI opponents, stats tracking, and instant web play.
