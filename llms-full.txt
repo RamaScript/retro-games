@@ -6,7 +6,7 @@
 - Developer: RamaScript (https://ramascript.com) · Contact: ramascript.main@gmail.com
 - Android Package: `com.ramascript.retro_games` (v1.0.19)
 - Price: Free, no account required, local storage for stats/high scores
-- Platforms: Web Browser (all 11 games run locally in JS) & Android (10 native offline games + Cap Sort web view)
+- Platforms: Web Browser & Android (10 local offline classics + original Cap Sort embed)
 - Themes: Dark neon arcade (default) and high-contrast Light mode
 
 ## Playable Games
@@ -20,7 +20,7 @@
 - [Tower of Hanoi](https://ramascript.com/retro-games/play/tower-of-hanoi/): Solve the classic recursive disk puzzle from 3 to 7 disks — or watch the optimal auto-solver. (1P · 3–7 Disks)
 - [Sudoku](https://ramascript.com/retro-games/play/sudoku/): Distraction-free 9×9 Sudoku with fresh puzzles, pencil notes, hints, undo, and timer. (1P · 3 Levels)
 - [Maze](https://ramascript.com/retro-games/play/maze/): Navigate 200 seeded labyrinth levels with trail glow, loops, and a BFS shortest-path Hint. (1P · 200 Levels)
-- [Cap Sort](https://ramascript.com/retro-games/play/cap-sort/): Relaxing offline color-and-symbol cap sorting puzzle with Undo, +1 Tube helper, and endless levels. (1P · Endless)
+- [Cap Sort](https://ramascript.com/retro-games/play/cap-sort/): The original Cap Sort bottle-cap color puzzle — embedded right inside Retro Games. (1P · Original)
 
 ## Strategy Guides & Blog
 - [Best Offline Games for Android With No WiFi (2026 Guide)](https://ramascript.com/retro-games/blog/best-offline-games-android-no-wifi.html): Looking for fun offline games that work on flights, commutes, and low-signal areas? Here are 11 lightweight classic arcade, board, and puzzle games you can play with zero WiFi.
@@ -209,19 +209,18 @@
 
 ### Cap Sort (https://ramascript.com/retro-games/play/cap-sort/)
 
-- Genre: Color Puzzle | Modes: 1P · Endless | Ages: 5+
+- Genre: Color Puzzle | Modes: 1P · Original | Ages: 5+
 
 - How to play:
-  - Tap any tube to select its top group of matching caps.
-  - Tap another tube with the same top color (or an empty tube) to pour them over.
-  - Every cap has both a high-contrast color and a distinct symbol for easy recognition.
-  - Use Undo to reverse mistakes or tap +1 Tube for an extra buffer stack.
-  - Complete every tube with 4 matching caps to advance to the next level!
+  - Wait a moment for the original Cap Sort game to load inside the cabinet.
+  - Tap or drag bottle caps to group matching colors together.
+  - Use Reload in the toolbar to restart cleanly anytime.
+  - Tap Open Tab if you prefer playing Cap Sort in a dedicated full browser tab.
 
 - Tips:
-  - Try to empty one full buffer tube as early as possible — empty tubes are your superpower.
-  - Never bury a cap you only have 1 visible copy of beneath deep mismatched stacks.
-  - Save the +1 Tube button for harder 6- and 7-color stages.
+  - Always keep an empty slot or buffer stack clear before unpacking deep mixed stacks.
+  - Focus on clearing shallow colors first to expose buried caps underneath.
+  - Toggle Fullscreen in the cabinet toolbar for distraction-free mobile or desktop play.
 
 
 ## Frequently Asked Questions
@@ -233,7 +232,7 @@ A: Yes. All 11 classic games are free to play right inside your browser in our <
 A: Retro Games bundles 11 timeless arcade, board, and brain puzzle classics: Flappy Bird, Snake, 2048, Simon Says, Tic Tac Toe, Ludo, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze (200 levels), and Cap Sort.
 
 **Q: Does Retro Games work offline with no WiFi?**
-A: Yes. On the web arcade, all 11 games run locally in your browser with saved high scores in localStorage. On Android, 10 games run completely offline natively using local SQLite storage and audio assets; Cap Sort loads in-app via WebView.
+A: Ten of the eleven games (Snake, Flappy Bird, 2048, Ludo, Tic Tac Toe, Dots &amp; Boxes, Simon Says, Tower of Hanoi, Sudoku, and Maze) run 100% locally offline on both Android and the Web Arcade. Cap Sort loads the original Cap Sort game inside an embedded view.
 
 **Q: Can two or four people play together on one phone?**
 A: Yes! Ludo supports 2-player and 4-player local pass-and-play (plus vs AI), while Tic Tac Toe and Dots &amp; Boxes both include local 2-player modes alongside smart AI opponents.

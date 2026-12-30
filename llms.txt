@@ -6,7 +6,7 @@
 - Developer: RamaScript (https://ramascript.com) · Contact: ramascript.main@gmail.com
 - Android Package: `com.ramascript.retro_games` (v1.0.19)
 - Price: Free, no account required, local storage for stats/high scores
-- Platforms: Web Browser (all 11 games run locally in JS) & Android (10 native offline games + Cap Sort web view)
+- Platforms: Web Browser & Android (10 local offline classics + original Cap Sort embed)
 - Themes: Dark neon arcade (default) and high-contrast Light mode
 
 ## Playable Games
@@ -20,7 +20,7 @@
 - [Tower of Hanoi](https://ramascript.com/retro-games/play/tower-of-hanoi/): Solve the classic recursive disk puzzle from 3 to 7 disks — or watch the optimal auto-solver. (1P · 3–7 Disks)
 - [Sudoku](https://ramascript.com/retro-games/play/sudoku/): Distraction-free 9×9 Sudoku with fresh puzzles, pencil notes, hints, undo, and timer. (1P · 3 Levels)
 - [Maze](https://ramascript.com/retro-games/play/maze/): Navigate 200 seeded labyrinth levels with trail glow, loops, and a BFS shortest-path Hint. (1P · 200 Levels)
-- [Cap Sort](https://ramascript.com/retro-games/play/cap-sort/): Relaxing offline color-and-symbol cap sorting puzzle with Undo, +1 Tube helper, and endless levels. (1P · Endless)
+- [Cap Sort](https://ramascript.com/retro-games/play/cap-sort/): The original Cap Sort bottle-cap color puzzle — embedded right inside Retro Games. (1P · Original)
 
 ## Strategy Guides & Blog
 - [Best Offline Games for Android With No WiFi (2026 Guide)](https://ramascript.com/retro-games/blog/best-offline-games-android-no-wifi.html): Looking for fun offline games that work on flights, commutes, and low-signal areas? Here are 11 lightweight classic arcade, board, and puzzle games you can play with zero WiFi.
