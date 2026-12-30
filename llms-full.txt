@@ -4,9 +4,9 @@
 
 ## Key Facts
 - Developer: RamaScript (https://ramascript.com) · Contact: ramascript.main@gmail.com
-- Android Package: `com.ramascript.retro_games` (v1.0.18)
+- Android Package: `com.ramascript.retro_games` (v1.0.19)
 - Price: Free, no account required, local storage for stats/high scores
-- Platforms: Web Browser &amp; Android (all 11 games run 100% locally offline with zero WebView embeds)
+- Platforms: Web Browser (all 11 games run locally in JS) & Android (10 native offline games + Cap Sort web view)
 - Themes: Dark neon arcade (default) and high-contrast Light mode
 
 ## Playable Games
@@ -233,7 +233,7 @@ A: Yes. All 11 classic games are free to play right inside your browser in our <
 A: Retro Games bundles 11 timeless arcade, board, and brain puzzle classics: Flappy Bird, Snake, 2048, Simon Says, Tic Tac Toe, Ludo, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze (200 levels), and Cap Sort.
 
 **Q: Does Retro Games work offline with no WiFi?**
-A: Yes! Both the Android app (v1.0.18+) and our Web Arcade run all 11 games 100% locally offline — including the newly rebuilt native Cap Sort with zero external web views or WiFi needed.
+A: Yes. On the web arcade, all 11 games run locally in your browser with saved high scores in localStorage. On Android, 10 games run completely offline natively using local SQLite storage and audio assets; Cap Sort loads in-app via WebView.
 
 **Q: Can two or four people play together on one phone?**
 A: Yes! Ludo supports 2-player and 4-player local pass-and-play (plus vs AI), while Tic Tac Toe and Dots &amp; Boxes both include local 2-player modes alongside smart AI opponents.

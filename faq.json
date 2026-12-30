@@ -12,7 +12,7 @@
     },
     {
       "question": "Does Retro Games work offline with no WiFi?",
-      "answer": "Yes! Both the Android app (v1.0.18+) and our Web Arcade run all 11 games 100% locally offline \u2014 including the newly rebuilt native Cap Sort with zero external web views or WiFi needed."
+      "answer": "Yes. On the web arcade, all 11 games run locally in your browser with saved high scores in localStorage. On Android, 10 games run completely offline natively using local SQLite storage and audio assets; Cap Sort loads in-app via WebView."
     },
     {
       "question": "Can two or four people play together on one phone?",
