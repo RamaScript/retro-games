@@ -4,15 +4,15 @@
   "questions": [
     {
       "question": "Is Retro Games completely free to play on the web and Android?",
-      "answer": "Yes. All 11 classic games are free to play right inside your browser in our <a href='play/'>Web Arcade</a> with no signup, no downloads, and zero pop-up ads. The Android app is also available free on Google Play."
+      "answer": "Yes. All classic games are free to play right inside your browser in our <a href='play/'>Web Arcade</a> with no signup, no downloads, and zero pop-up ads. The Android app is also available free on Google Play."
     },
     {
       "question": "Which games are included in Retro Games?",
-      "answer": "Retro Games bundles 11 timeless arcade, board, and brain puzzle classics: Flappy Bird, Snake, 2048, Simon Says, Tic Tac Toe, Ludo, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze (200 levels), and Cap Sort."
+      "answer": "Retro Games bundles timeless arcade, board, and brain puzzle classics: Flappy Bird, Snake, 2048, Simon Says, Tic Tac Toe, Ludo, Dots &amp; Boxes, Tower of Hanoi, Sudoku, Maze (200 levels), and Cap Sort."
     },
     {
       "question": "Does Retro Games work offline with no WiFi?",
-      "answer": "Ten of the eleven games (Snake, Flappy Bird, 2048, Ludo, Tic Tac Toe, Dots &amp; Boxes, Simon Says, Tower of Hanoi, Sudoku, and Maze) run 100% locally offline on both Android and the Web Arcade. Cap Sort loads the original Cap Sort game inside an embedded view."
+      "answer": "Our native classic games (Snake, Flappy Bird, 2048, Ludo, Tic Tac Toe, Dots &amp; Boxes, Simon Says, Tower of Hanoi, Sudoku, and Maze) run 100% locally offline on both Android and the Web Arcade. Cap Sort loads the original Cap Sort game inside an embedded view."
     },
     {
       "question": "Can two or four people play together on one phone?",
@@ -32,7 +32,7 @@
     },
     {
       "question": "What makes Retro Games different from typical mobile arcade apps?",
-      "answer": "Instead of bloated 3D assets, forced online logins, or downloading 11 separate apps, Retro Games gives you a lightweight, unified neon arcade with crisp Light &amp; Dark themes, real AI opponents, stats tracking, and instant web play."
+      "answer": "Instead of bloated 3D assets, forced online logins, or downloading separate apps, Retro Games gives you a lightweight, unified neon arcade with crisp Light &amp; Dark themes, real AI opponents, stats tracking, and instant web play."
     }
   ]
 }

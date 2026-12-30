@@ -246,7 +246,10 @@
     const totals = getTotals();
     document.querySelectorAll('[data-total-played]').forEach((el) => { el.textContent = String(totals.played); });
     document.querySelectorAll('[data-total-wins]').forEach((el) => { el.textContent = String(totals.wins); });
-    document.querySelectorAll('[data-games-tried]').forEach((el) => { el.textContent = `${totals.gamesTried}/11`; });
+    document.querySelectorAll('[data-games-tried]').forEach((el) => {
+      const cardCount = document.querySelectorAll('[data-filter-item="games"]').length;
+      el.textContent = cardCount > 0 ? `${totals.gamesTried}/${cardCount}` : String(totals.gamesTried);
+    });
 
     Object.keys(totals.all).forEach((gid) => updateStatsDom(gid, getStats(gid)));
   }
