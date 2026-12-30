@@ -4,9 +4,9 @@
 
 ## Key Facts
 - Developer: RamaScript (https://ramascript.com) · Contact: ramascript.main@gmail.com
-- Android Package: `com.ramascript.retro_games` (v1.0.17)
+- Android Package: `com.ramascript.retro_games` (v1.0.18)
 - Price: Free, no account required, local storage for stats/high scores
-- Platforms: Web Browser (all 11 games run locally in JS) & Android (10 native offline games + Cap Sort web view)
+- Platforms: Web Browser &amp; Android (all 11 games run 100% locally offline with zero WebView embeds)
 - Themes: Dark neon arcade (default) and high-contrast Light mode
 
 ## Playable Games
